@@ -123,7 +123,23 @@ def verify_password(password: str, record: dict[str, Any]) -> bool:
     except Exception:
         return False
 
-
+def footer() -> None:
+    """渲染页面底部说明。"""
+    st.markdown(
+        """
+        <div style="
+            margin-top: 32px;
+            padding-top: 16px;
+            border-top: 1px solid #e5e7eb;
+            text-align: center;
+            color: #94a3b8;
+            font-size: 13px;
+        ">
+            GridVision 输电巡检智能运营平台 · 公开示例环境
+        </div>
+        """,
+        unsafe_allow_html=True,
+    )
 def require_streamlit_login() -> dict[str, Any]:
     if st.session_state.get("auth_user"):
         return st.session_state.auth_user
