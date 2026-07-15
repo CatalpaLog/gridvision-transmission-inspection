@@ -1,0 +1,17 @@
+{
+  "dataset": "data/insulator-defect-detection-preview-v1",
+  "status": "PASS_WITH_WARNINGS",
+  "images": 17,
+  "objects": 65,
+  "splits": {
+    "train": 12,
+    "val": 3,
+    "test": 2
+  },
+  "duplicateHashes": 0,
+  "errors": [],
+  "warnings": [
+    "normal samples are insufficient: 1",
+    "dataset is a preview/regression subset, not training scale: 17 images"
+  ]
+}

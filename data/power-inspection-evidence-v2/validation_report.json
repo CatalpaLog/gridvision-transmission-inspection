@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "rawIndependentImages": 97,
+  "totalBrowsableSamples": 133,
+  "duplicateRawSha": 0,
+  "errors": [],
+  "warnings": [
+    "正常/困难负样本仍少于生产训练建议量",
+    "跨来源弱标签必须经行业审核后才能进入正式验收"
+  ]
+}

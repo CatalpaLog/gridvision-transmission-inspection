@@ -1,0 +1,76 @@
+{
+  "runId": "RUN-GRIDVISION-YOLO11N-001",
+  "modelName": "GridVision YOLO11n Detector",
+  "modelVersion": "0.1.0",
+  "modelHash": "3cc0f4f82b9ba8694a86e73fd282b0dbfcade2f7d01f5d606cf1fbe8d162720f",
+  "framework": "Ultralytics 8.3.235 / PyTorch 2.10.0 CPU",
+  "task": "object_detection",
+  "datasetVersion": "v1.0.0-strong-box",
+  "training": {
+    "images": 12,
+    "validationImages": 3,
+    "testImages": 2,
+    "epochs": 2,
+    "imgsz": 320,
+    "batch": 4,
+    "pretrained": false,
+    "seed": 20260714
+  },
+  "validation": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "map50": 0.0,
+    "map5095": 0.0,
+    "inferenceMsPerImage": 64.2
+  },
+  "test": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "map50": 0.0,
+    "map5095": 0.0,
+    "inferenceMsPerImage": 97.4
+  },
+  "status": "ARCHIVED",
+  "decision": "数据规模与训练轮次不足，未形成有效检测能力；保留模型制品、训练曲线和失败结果用于数据缺口分析。",
+  "artifacts": {
+    "weights": "mlops/artifacts/yolo-detector/gridvision-yolo11n-v1/weights/best.pt",
+    "results": "mlops/artifacts/yolo-detector/gridvision-yolo11n-v1/results.csv",
+    "curves": "mlops/artifacts/yolo-detector/gridvision-yolo11n-v1/results.png"
+  },
+  "epochMetrics": [
+    {
+      "epoch": 1.0,
+      "time": 3.74066,
+      "train/box_loss": 4.31802,
+      "train/cls_loss": 4.55844,
+      "train/dfl_loss": 4.41452,
+      "metrics/precision(B)": 0.0,
+      "metrics/recall(B)": 0.0,
+      "metrics/mAP50(B)": 0.0,
+      "metrics/mAP50-95(B)": 0.0,
+      "val/box_loss": 3.83177,
+      "val/cls_loss": 4.52449,
+      "val/dfl_loss": 4.15885,
+      "lr/pg0": 2.858e-05,
+      "lr/pg1": 2.858e-05,
+      "lr/pg2": 2.858e-05
+    },
+    {
+      "epoch": 2.0,
+      "time": 5.64778,
+      "train/box_loss": 4.50699,
+      "train/cls_loss": 4.64411,
+      "train/dfl_loss": 4.6216,
+      "metrics/precision(B)": 0.0,
+      "metrics/recall(B)": 0.0,
+      "metrics/mAP50(B)": 0.0,
+      "metrics/mAP50-95(B)": 0.0,
+      "val/box_loss": 3.83268,
+      "val/cls_loss": 4.52493,
+      "val/dfl_loss": 4.15885,
+      "lr/pg0": 3.60822e-05,
+      "lr/pg1": 3.60822e-05,
+      "lr/pg2": 3.60822e-05
+    }
+  ]
+}

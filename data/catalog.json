@@ -1,0 +1,54 @@
+{
+  "generatedAt": "2026-07-14",
+  "policy": "只内置许可明确、可归因的数据；公开数据验证与客户现场验收严格分离。",
+  "sources": [
+    {
+      "id": "IDID-DN-PREVIEW",
+      "name": "Insulator-Defect Detection 公开预览子集",
+      "status": "EMBEDDED",
+      "includedImages": 17,
+      "fullImages": 1600,
+      "fullObjects": 5373,
+      "classes": [
+        "insulator",
+        "pollution-flashover",
+        "broken"
+      ],
+      "license": "CC BY 4.0",
+      "sourcePage": "https://datasetninja.com/insulator-defect-detection",
+      "originalSource": "https://figshare.com/",
+      "paper": "Insulator-Defect Detection Algorithm Based on Improved YOLOv7",
+      "doi": "10.3390/s22228801",
+      "use": "内置17张缩放预览和对应可视化标注，用于数据浏览、格式转换、真实基线评测和Bad Case闭环。",
+      "limitations": "不是1600张原始高分辨率全集；不能代替客户现场数据。"
+    },
+    {
+      "id": "INSPLAD",
+      "name": "InsPLAD",
+      "status": "CATALOG_ONLY",
+      "fullImages": 10607,
+      "objects": 28933,
+      "classes": 17,
+      "sourcePage": "https://github.com/andreluizbvs/InsPLAD",
+      "use": "多资产真实UAV场景扩展、目标检测、故障分类和异常检测。",
+      "limitations": "未随系统包分发；官方仓库许可证为CC BY-NC 3.0，仅适合非商业研究验证，商业使用需另行获得授权。",
+      "license": "CC BY-NC 3.0"
+    },
+    {
+      "id": "MPID",
+      "name": "Merged Public Insulator Dataset",
+      "status": "CATALOG_ONLY",
+      "classes": [
+        "glass",
+        "porcelain",
+        "composite"
+      ],
+      "license": "CC BY 4.0（数据说明）",
+      "sourcePage": "https://github.com/phd-benel/MPID",
+      "use": "不同材质、天气、季节、视角的真实UAV绝缘子检测。",
+      "limitations": "未随系统包分发；完整数据位于作者Google Drive。",
+      "downloadCommand": "npm run data:fetch-mpid",
+      "downloadMechanism": "作者公开Google Drive；通过显式许可确认脚本下载。"
+    }
+  ]
+}

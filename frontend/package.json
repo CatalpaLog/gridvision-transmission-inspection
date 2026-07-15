@@ -1,0 +1,29 @@
+{
+  "name": "transmission-inspection-web",
+  "version": "4.2.2",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build && node scripts/sync-root-entry.mjs",
+    "preview": "vite preview --host 0.0.0.0",
+    "lint": "eslint .",
+    "format": "prettier --write \"src/**/*.{js,vue,css}\"",
+    "check": "npm run lint && npm run build",
+    "sync-entry": "node scripts/sync-root-entry.mjs",
+    "smoke": "node scripts/smoke-test.mjs"
+  },
+  "dependencies": {
+    "@vitejs/plugin-vue": "^6.0.7",
+    "pinia": "^3.0.4",
+    "vite": "^8.1.0",
+    "vue": "^3.5.39",
+    "vue-router": "^4.5.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.1",
+    "eslint": "^9.39.1",
+    "eslint-plugin-vue": "^10.6.0",
+    "prettier": "^3.7.4"
+  }
+}

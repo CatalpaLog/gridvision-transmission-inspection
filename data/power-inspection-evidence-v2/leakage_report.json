@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "duplicateSha256": [],
+  "parentSplitPolicy": "派生样本只来自train父样本，并与父样本保持同一训练用途；跨来源证据全部保留在test_cross_source。",
+  "trainParentCount": 12,
+  "crossSourceRawCount": 80
+}

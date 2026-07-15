@@ -1,0 +1,1 @@
+import{J as e,Z as t,ht as n,it as r,ot as i}from"./index-C6ev7URR.js";var a={class:`page-title`},o={__name:`PageHeader`,props:{title:{type:String,required:!0},desc:{type:String,required:!0}},setup(o){return(s,c)=>(r(),t(`header`,a,[e(`div`,null,[e(`h1`,null,n(o.title),1),e(`p`,null,n(o.desc),1)]),i(s.$slots,`default`)]))}};export{o as t};

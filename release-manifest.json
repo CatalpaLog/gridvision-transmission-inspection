@@ -1,0 +1,96 @@
+{
+  "system": "输电巡检智能运营平台",
+  "version": "4.2.2",
+  "generatedAt": "2026-07-15T03:51:25+00:00",
+  "runtime": {
+    "web": "Vue 3 + Vite",
+    "api": "Node.js",
+    "ai": "Python / OpenCV / scikit-learn / Ultralytics",
+    "storage": "SQLite + filesystem",
+    "standaloneEntry": "Streamlit"
+  },
+  "security": {
+    "authentication": "Fixed public-demo accounts + PBKDF2-SHA256 runtime hashes + server-side opaque session",
+    "authorization": "server-side RBAC + object data scope",
+    "requestProtection": [
+      "CSRF",
+      "same-origin development proxy",
+      "strict CORS for separated deployments",
+      "rate limiting",
+      "security headers"
+    ],
+    "fileProtection": [
+      "path allowlist",
+      "size limit",
+      "MIME and magic-signature validation"
+    ],
+    "audit": "HMAC chained tamper-evident events",
+    "github": [
+      "CODEOWNERS",
+      "CodeQL",
+      "Dependabot",
+      "security and quality workflow"
+    ],
+    "demoAccess": {
+      "accounts": [
+        "inspector",
+        "teamlead",
+        "manager",
+        "aiadmin",
+        "auditor"
+      ],
+      "password": "123456",
+      "source": "config/demo-accounts.json"
+    }
+  },
+  "assets": {
+    "systemMaterials": 137,
+    "independentImages": 97,
+    "browsableSamples": 133,
+    "strongLabeledImages": 17,
+    "strongLabeledObjects": 65,
+    "badCases": 11
+  },
+  "registeredModelFamilies": [
+    "GridVision Risk Classifier",
+    "GridVision Region Detector",
+    "YOLO11n Detection Baseline",
+    "Controlled Heuristic Fallback"
+  ],
+  "quality": {
+    "securityCheck": "PASS",
+    "backendSyntax": "PASS",
+    "frontendLint": "PASS",
+    "productionBuild": "PASS (105 modules)",
+    "dataLeakage": "PASS",
+    "authenticatedRbacSmoke": "PASS",
+    "csrf": "PASS",
+    "scopedData": "PASS",
+    "highRiskDutySeparation": "PASS",
+    "auditChain": "PASS",
+    "modelAcceptanceGate": "PASS / blocking conditions enforced",
+    "streamlitSyntax": "PASS"
+  },
+  "sha256": {
+    "packageLock": "6de3677260807c3bd58510382380e63cab9d24a3cb721104855817e30c4425e2",
+    "streamlitApp": "ec4ab11c07d4e8fe711e669058aa8b245e56ebcfe727aa8247cfac6a3c79faff",
+    "securityModule": "92814fa6f104ea7156d5c888e04f9fa9d30aee214aecee3193418b82caf55cfe",
+    "server": "2a6d842fdbd7f2576a93d3e713da39e94942d7abf7f6f84fb740303d789e307d",
+    "systemArchitecture": "1dd12ad5209f2031ba4fa90ce3d89d221c3d3fb62865883ff467aff038429374",
+    "securityArchitecture": "858039f0b13c0498650866a14dfc82f41017d65bc7c20bb5e52f56d6d0aab605",
+    "regionModel": "ed532d043e46814c38370b1f395c9d244831f8b51f7301320659ebd06b8c9663",
+    "riskModelRawOnly": "a750cc901e9f7d9597c5319d7087670018cffd6f66d7ddf98bcea771bb325725",
+    "riskModelScenarioAugmented": "8bd169d7fb18bbdaa6c9d85c3de8d57dc27dac89e8337485fad7e70d08ffa290",
+    "yoloWeights": "efbd9157aec7985cf28826b58e928ccb0b8576e7d7c126f5087df7721e187bdc"
+  },
+  "documentation": {
+    "files": 64,
+    "architectureDiagrams": 6,
+    "entry": "docs/README.md",
+    "security": "docs/07_SECURITY/SECURITY_AND_AUDIT.md",
+    "repositorySecurity": "docs/07_SECURITY/GITHUB_REPOSITORY_SECURITY.md",
+    "verification": "docs/10_QUALITY/SECURITY_VERIFICATION.md"
+  },
+  "releaseName": "Operations, Security and Knowledge Architecture",
+  "copyright": "© 2026 CatalpaLog 版权所有 · 未经授权不得修改、复制、分发或商用"
+}

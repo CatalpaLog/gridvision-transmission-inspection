@@ -1,0 +1,31 @@
+node_modules/
+frontend/dist/
+backend/data/lifecycle-state.json
+backend/data/audit-log.json
+__pycache__/
+*.pyc
+*.log
+data/external/
+runs/
+mlruns/
+.env
+.streamlit/secrets.toml
+.venv/
+
+# Local authentication and secrets
+backend/data/auth-users.json
+.security/
+
+# Runtime workspace data
+app-data/*.db
+app-data/*.db-*
+app-data/materials/uploads/*
+!app-data/materials/uploads/.gitkeep
+app-data/materials.json
+
+# Security and local credentials
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json

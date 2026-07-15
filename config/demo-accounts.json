@@ -1,0 +1,51 @@
+{
+  "mode": "public-demo",
+  "commonPassword": "123456",
+  "accounts": [
+    {
+      "id": "USR-INSPECTOR-001",
+      "username": "inspector",
+      "displayName": "一线巡检员",
+      "roleKey": "inspector",
+      "team": "班组A",
+      "region": "东部区域",
+      "dataScope": "SELF_TEAM"
+    },
+    {
+      "id": "USR-LEAD-001",
+      "username": "teamlead",
+      "displayName": "东部区域班组长",
+      "roleKey": "team_lead",
+      "team": "班组A",
+      "region": "东部区域",
+      "dataScope": "TEAM"
+    },
+    {
+      "id": "USR-MANAGER-001",
+      "username": "manager",
+      "displayName": "东部区域运维主管",
+      "roleKey": "operations_manager",
+      "team": "",
+      "region": "东部区域",
+      "dataScope": "REGION"
+    },
+    {
+      "id": "USR-AIADMIN-001",
+      "username": "aiadmin",
+      "displayName": "AI平台主管",
+      "roleKey": "ai_admin",
+      "team": "",
+      "region": "全局AI资产",
+      "dataScope": "AI_GLOBAL"
+    },
+    {
+      "id": "USR-AUDITOR-001",
+      "username": "auditor",
+      "displayName": "安全审计员",
+      "roleKey": "auditor",
+      "team": "",
+      "region": "全局审计",
+      "dataScope": "AUDIT_GLOBAL"
+    }
+  ]
+}

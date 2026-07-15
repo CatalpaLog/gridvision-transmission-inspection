@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="960" viewBox="0 0 1440 960">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8fafc"/><stop offset="1" stop-color="#eef4ff"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#0f172a" flood-opacity="0.10"/></filter>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#64748b"/></marker>
+    <style>
+      .title{font:700 34px Arial,'Microsoft YaHei',sans-serif;fill:#0f172a}.subtitle{font:400 16px Arial,'Microsoft YaHei',sans-serif;fill:#64748b}
+      .lane{font:700 17px Arial,'Microsoft YaHei',sans-serif;fill:#334155}.box-title{font:700 18px Arial,'Microsoft YaHei',sans-serif;fill:#0f172a}.box-text{font:400 14px Arial,'Microsoft YaHei',sans-serif;fill:#475569}
+      .edge{stroke:#64748b;stroke-width:2;fill:none;marker-end:url(#arrow)}.label{font:600 13px Arial,'Microsoft YaHei',sans-serif;fill:#475569}
+    </style>
+  </defs>
+  <rect width="1440" height="960" fill="url(#bg)"/>
+  <text x="64" y="62" class="title">输电巡检智能运营平台｜系统架构</text>
+  <text x="64" y="92" class="subtitle">以业务服务为可信控制面，统一承载身份权限、巡检作业、视觉推理、模型治理、报告工单与审计追溯</text>
+
+  <rect x="52" y="130" width="1336" height="132" rx="22" fill="#ffffff" stroke="#cbd5e1" filter="url(#shadow)"/>
+  <text x="76" y="162" class="lane">访问与交互层</text>
+  <g transform="translate(90,180)"><rect width="245" height="58" rx="14" fill="#eff6ff" stroke="#60a5fa"/><text x="122" y="25" text-anchor="middle" class="box-title">Vue 3 运营工作台</text><text x="122" y="45" text-anchor="middle" class="box-text">19条业务与治理路由</text></g>
+  <g transform="translate(390,180)"><rect width="245" height="58" rx="14" fill="#eff6ff" stroke="#60a5fa"/><text x="122" y="25" text-anchor="middle" class="box-title">Streamlit 业务入口</text><text x="122" y="45" text-anchor="middle" class="box-text">核心链路与独立运行</text></g>
+  <g transform="translate(690,180)"><rect width="245" height="58" rx="14" fill="#f5f3ff" stroke="#8b5cf6"/><text x="122" y="25" text-anchor="middle" class="box-title">角色化导航与数据范围</text><text x="122" y="45" text-anchor="middle" class="box-text">页面、动作、对象三层约束</text></g>
+  <g transform="translate(990,180)"><rect width="300" height="58" rx="14" fill="#f8fafc" stroke="#94a3b8"/><text x="150" y="25" text-anchor="middle" class="box-title">外部工程平台</text><text x="150" y="45" text-anchor="middle" class="box-text">CVAT / MLflow / DVC / 对象存储</text></g>
+
+  <rect x="52" y="298" width="1336" height="206" rx="22" fill="#ffffff" stroke="#cbd5e1" filter="url(#shadow)"/>
+  <text x="76" y="332" class="lane">安全控制面与业务服务层</text>
+  <g transform="translate(86,360)"><rect width="252" height="108" rx="16" fill="#ecfdf5" stroke="#34d399"/><text x="126" y="30" text-anchor="middle" class="box-title">身份与会话</text><text x="126" y="55" text-anchor="middle" class="box-text">PBKDF2-SHA256</text><text x="126" y="76" text-anchor="middle" class="box-text">HttpOnly / SameSite Cookie</text><text x="126" y="97" text-anchor="middle" class="box-text">CSRF / 限流 / 锁定</text></g>
+  <g transform="translate(370,360)"><rect width="252" height="108" rx="16" fill="#ecfdf5" stroke="#34d399"/><text x="126" y="30" text-anchor="middle" class="box-title">RBAC与数据域</text><text x="126" y="55" text-anchor="middle" class="box-text">5类角色、服务端强制授权</text><text x="126" y="76" text-anchor="middle" class="box-text">组织/班组对象范围</text><text x="126" y="97" text-anchor="middle" class="box-text">高风险双层职责分离</text></g>
+  <g transform="translate(654,360)"><rect width="252" height="108" rx="16" fill="#fff7ed" stroke="#fb923c"/><text x="126" y="30" text-anchor="middle" class="box-title">Node.js 业务API</text><text x="126" y="55" text-anchor="middle" class="box-text">任务 / 素材 / 复核 / 报告</text><text x="126" y="76" text-anchor="middle" class="box-text">工单 / 规则 / AI生命周期</text><text x="126" y="97" text-anchor="middle" class="box-text">状态门禁与输入校验</text></g>
+  <g transform="translate(938,360)"><rect width="252" height="108" rx="16" fill="#fef2f2" stroke="#f87171"/><text x="126" y="30" text-anchor="middle" class="box-title">审计与安全策略</text><text x="126" y="55" text-anchor="middle" class="box-text">操作身份、原因、前后状态</text><text x="126" y="76" text-anchor="middle" class="box-text">HMAC链式完整性校验</text><text x="126" y="97" text-anchor="middle" class="box-text">敏感字段按角色脱敏</text></g>
+
+  <rect x="52" y="540" width="1336" height="164" rx="22" fill="#ffffff" stroke="#cbd5e1" filter="url(#shadow)"/>
+  <text x="76" y="574" class="lane">AI执行与模型治理层</text>
+  <g transform="translate(86,602)"><rect width="275" height="72" rx="15" fill="#eef2ff" stroke="#818cf8"/><text x="137" y="29" text-anchor="middle" class="box-title">Python视觉执行器</text><text x="137" y="53" text-anchor="middle" class="box-text">OpenCV / sklearn / Ultralytics</text></g>
+  <g transform="translate(405,602)"><rect width="275" height="72" rx="15" fill="#eef2ff" stroke="#818cf8"/><text x="137" y="29" text-anchor="middle" class="box-title">推理与复核证据</text><text x="137" y="53" text-anchor="middle" class="box-text">输入Hash / 原始分数 / 候选框 / 时延</text></g>
+  <g transform="translate(724,602)"><rect width="275" height="72" rx="15" fill="#eef2ff" stroke="#818cf8"/><text x="137" y="29" text-anchor="middle" class="box-title">模型准入门禁</text><text x="137" y="53" text-anchor="middle" class="box-text">数据版本 / 指标切片 / 风险阈值 / 状态机</text></g>
+  <g transform="translate(1043,602)"><rect width="275" height="72" rx="15" fill="#eef2ff" stroke="#818cf8"/><text x="137" y="29" text-anchor="middle" class="box-title">Bad Case回流</text><text x="137" y="53" text-anchor="middle" class="box-text">误检漏检 / 困难样本 / 复测闭环</text></g>
+
+  <rect x="52" y="740" width="1336" height="146" rx="22" fill="#ffffff" stroke="#cbd5e1" filter="url(#shadow)"/>
+  <text x="76" y="774" class="lane">数据与制品层</text>
+  <g transform="translate(92,804)"><rect width="240" height="52" rx="13" fill="#f8fafc" stroke="#94a3b8"/><text x="120" y="23" text-anchor="middle" class="box-title">SQLite元数据</text><text x="120" y="42" text-anchor="middle" class="box-text">任务、素材、状态与事件</text></g>
+  <g transform="translate(362,804)"><rect width="240" height="52" rx="13" fill="#f8fafc" stroke="#94a3b8"/><text x="120" y="23" text-anchor="middle" class="box-title">文件与对象存储</text><text x="120" y="42" text-anchor="middle" class="box-text">图像、报告、上传与证据</text></g>
+  <g transform="translate(632,804)"><rect width="240" height="52" rx="13" fill="#f8fafc" stroke="#94a3b8"/><text x="120" y="23" text-anchor="middle" class="box-title">模型制品目录</text><text x="120" y="42" text-anchor="middle" class="box-text">模型、曲线、评测与Hash</text></g>
+  <g transform="translate(902,804)"><rect width="240" height="52" rx="13" fill="#f8fafc" stroke="#94a3b8"/><text x="120" y="23" text-anchor="middle" class="box-title">版本清单与血缘</text><text x="120" y="42" text-anchor="middle" class="box-text">数据、代码、模型、部署、报告</text></g>
+  <g transform="translate(1172,804)"><rect width="160" height="52" rx="13" fill="#f8fafc" stroke="#94a3b8"/><text x="80" y="23" text-anchor="middle" class="box-title">审计日志</text><text x="80" y="42" text-anchor="middle" class="box-text">链式校验</text></g>
+
+  <path class="edge" d="M212 238 L212 348"/><path class="edge" d="M512 238 L512 348"/><path class="edge" d="M812 238 L812 348"/>
+  <path class="edge" d="M906 414 L926 414"/><path class="edge" d="M780 468 L780 588"/>
+  <path class="edge" d="M223 674 L223 792"/><path class="edge" d="M542 674 L482 792"/><path class="edge" d="M861 674 L752 792"/><path class="edge" d="M1180 674 L1042 792"/>
+  <text x="224" y="292" class="label">HTTPS / Cookie / CSRF</text><text x="793" y="535" class="label">受控调度</text>
+</svg>

@@ -1,0 +1,37 @@
+{
+  "name": "transmission-inspection-platform",
+  "version": "4.2.2",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "engines": {
+    "node": ">=22.5",
+    "python": ">=3.10"
+  },
+  "scripts": {
+    "dev": "npm run security:bootstrap && node scripts/dev.mjs",
+    "demo": "npm run security:bootstrap && node scripts/demo.mjs",
+    "build": "npm --workspace frontend run build",
+    "benchmark": "python inference_service/benchmark.py",
+    "smoke": "node scripts/smoke.mjs",
+    "check": "npm run security:bootstrap && npm run security:check && npm --workspace backend run check && npm --workspace frontend run lint && npm run data:validate && npm run data:validate-evidence && npm run build && npm run smoke",
+    "data:rebuild": "python data/scripts/build_preview_dataset.py",
+    "data:validate": "python data/scripts/validate_dataset.py",
+    "data:evaluate": "python inference_service/evaluate_public_preview.py",
+    "data:fetch-full": "python data/scripts/fetch_full_dataset.py --dst data/external --confirm-license",
+    "data:fetch-mpid": "python data/scripts/fetch_mpid.py --dst data/external/mpid --confirm-license",
+    "data:build-evidence": "python data/scripts/build_evidence_dataset.py",
+    "data:validate-evidence": "python data/scripts/validate_evidence_dataset.py",
+    "model:train-risk": "python inference_service/train_risk_baseline.py",
+    "materials:seed": "node scripts/seed-material-library.cjs",
+    "materials:reset": "node scripts/seed-material-library.cjs --reset",
+    "model:train-region": "python inference_service/train_region_detector.py",
+    "model:train-yolo": "python inference_service/train_yolo.py --data data/insulator-defect-detection-preview-v1/dataset.yaml --model yolo11n.yaml --epochs 50 --imgsz 320 --batch 4 --project mlops/artifacts/yolo-detector --name gridvision-yolo11n-v2",
+    "workspace:reset": "node scripts/seed-material-library.cjs --reset",
+    "demo:streamlit": "python -m streamlit run streamlit_app.py",
+    "security:bootstrap": "node scripts/bootstrap-security.mjs",
+    "security:check": "node scripts/security-check.mjs"
+  }
+}

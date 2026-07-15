@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#64748b"/></marker></defs>
+<rect width="100%" height="100%" fill="#f8fafc"/>
+<text x="50" y="55" font-size="30" font-family="Arial" font-weight="700" fill="#0f172a">数据与模型血缘</text>
+<rect x="60" y="100" width="160" height="70" rx="18" fill="#fff" stroke="#93c5fd" stroke-width="2"/>
+<text x="140.0" y="141.0" text-anchor="middle" font-size="18" font-family="Arial" font-weight="600" fill="#1e3a8a">原始素材</text>
+<rect x="270" y="100" width="160" height="70" rx="18" fill="#fff" stroke="#93c5fd" stroke-width="2"/>
+<text x="350.0" y="141.0" text-anchor="middle" font-size="18" font-family="Arial" font-weight="600" fill="#1e3a8a">文件Hash</text>
+<rect x="480" y="100" width="160" height="70" rx="18" fill="#fff" stroke="#93c5fd" stroke-width="2"/>
+<text x="560.0" y="141.0" text-anchor="middle" font-size="18" font-family="Arial" font-weight="600" fill="#1e3a8a">数据版本</text>
+<rect x="690" y="100" width="160" height="70" rx="18" fill="#fff" stroke="#93c5fd" stroke-width="2"/>
+<text x="770.0" y="141.0" text-anchor="middle" font-size="18" font-family="Arial" font-weight="600" fill="#1e3a8a">实验Run</text>
+<rect x="900" y="100" width="160" height="70" rx="18" fill="#fff" stroke="#93c5fd" stroke-width="2"/>
+<text x="980.0" y="141.0" text-anchor="middle" font-size="18" font-family="Arial" font-weight="600" fill="#1e3a8a">模型版本</text>
+<rect x="690" y="290" width="160" height="70" rx="18" fill="#fff" stroke="#93c5fd" stroke-width="2"/>
+<text x="770.0" y="331.0" text-anchor="middle" font-size="18" font-family="Arial" font-weight="600" fill="#1e3a8a">推理证据</text>
+<rect x="480" y="290" width="160" height="70" rx="18" fill="#fff" stroke="#93c5fd" stroke-width="2"/>
+<text x="560.0" y="331.0" text-anchor="middle" font-size="18" font-family="Arial" font-weight="600" fill="#1e3a8a">人工问题</text>
+<rect x="270" y="290" width="160" height="70" rx="18" fill="#fff" stroke="#93c5fd" stroke-width="2"/>
+<text x="350.0" y="331.0" text-anchor="middle" font-size="18" font-family="Arial" font-weight="600" fill="#1e3a8a">报告版本</text>
+<rect x="60" y="290" width="160" height="70" rx="18" fill="#fff" stroke="#93c5fd" stroke-width="2"/>
+<text x="140.0" y="331.0" text-anchor="middle" font-size="18" font-family="Arial" font-weight="600" fill="#1e3a8a">工单/复验</text>
+<path d="M140.0,170 C140.0,135.0 350.0,135.0 350.0,100" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<path d="M350.0,170 C350.0,135.0 560.0,135.0 560.0,100" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<path d="M560.0,170 C560.0,135.0 770.0,135.0 770.0,100" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<path d="M770.0,170 C770.0,135.0 980.0,135.0 980.0,100" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<path d="M980.0,170 C980.0,230.0 770.0,230.0 770.0,290" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<path d="M770.0,360 C770.0,325.0 560.0,325.0 560.0,290" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<path d="M560.0,360 C560.0,325.0 350.0,325.0 350.0,290" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<path d="M350.0,360 C350.0,325.0 140.0,325.0 140.0,290" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+</svg>

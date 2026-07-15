@@ -1,0 +1,61 @@
+{
+  "policy": "按来源、许可、标注强度和用途隔离；弱标签不进入正式目标检测验收。",
+  "sources": {
+    "idid_strong": {
+      "name": "Insulator-Defect Detection公开预览",
+      "license": "CC BY 4.0",
+      "page": "https://datasetninja.com/insulator-defect-detection",
+      "strength": "strong_box",
+      "use": "框标注检测与域内评测"
+    },
+    "roboflow_idid": {
+      "name": "Insulator Defect Detection Roboflow预览",
+      "license": "CC BY 4.0",
+      "page": "https://universe.roboflow.com/insulator-defect-detection/insulator-defect-detection",
+      "strength": "weak_review",
+      "use": "跨来源证据与人工复核"
+    },
+    "roboflow_gz": {
+      "name": "GZ Insulator Roboflow预览",
+      "license": "CC BY 4.0",
+      "page": "https://universe.roboflow.com/insulator-defect-detection/gz",
+      "strength": "weak_image",
+      "use": "跨来源风险分类评测"
+    },
+    "epri": {
+      "name": "Curated EPRI Insulator Dataset预览",
+      "license": "CC BY 4.0",
+      "page": "https://universe.roboflow.com/electric-power-research-institute/insulator-data-set",
+      "strength": "weak_image",
+      "use": "跨来源缺陷正样本"
+    },
+    "broken": {
+      "name": "Broken Insulators Roboflow预览",
+      "license": "CC BY 4.0",
+      "page": "https://universe.roboflow.com/insulator-dataset/broken-insulators",
+      "strength": "weak_image",
+      "use": "跨来源破损正样本"
+    },
+    "faults": {
+      "name": "Faults of Transmission Line Insulators预览",
+      "license": "CC BY 4.0",
+      "page": "https://universe.roboflow.com/insulator-defect-detection/faults-of-transmission-line-insulators",
+      "strength": "unreviewed",
+      "use": "困难样本池，默认不计入指标"
+    },
+    "powerline": {
+      "name": "Powerline Fault Detection预览",
+      "license": "CC BY 4.0",
+      "page": "https://universe.roboflow.com/powerline-dataset/powerline-fault-detection",
+      "strength": "weak_image",
+      "use": "非绝缘子风险/困难负样本跨域评测"
+    },
+    "mpid": {
+      "name": "MPID官方论文样例图裁剪",
+      "license": "CC BY 4.0（仓库说明）",
+      "page": "https://github.com/phd-benel/MPID",
+      "strength": "asset_only",
+      "use": "材质、视角与距离多样性，默认不计入缺陷指标"
+    }
+  }
+}

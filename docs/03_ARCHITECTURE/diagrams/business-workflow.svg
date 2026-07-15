@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="770" viewBox="0 0 1200 770">
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#64748b"/></marker></defs>
+<rect width="100%" height="100%" fill="#f8fafc"/>
+<text x="50" y="55" font-size="30" font-family="Arial" font-weight="700" fill="#0f172a">输电巡检业务闭环</text>
+<rect x="50" y="100" width="150" height="70" rx="18" fill="#fff" stroke="#93c5fd" stroke-width="2"/>
+<text x="125.0" y="141.0" text-anchor="middle" font-size="18" font-family="Arial" font-weight="600" fill="#1e3a8a">任务创建</text>
+<rect x="250" y="100" width="150" height="70" rx="18" fill="#fff" stroke="#93c5fd" stroke-width="2"/>
+<text x="325.0" y="141.0" text-anchor="middle" font-size="18" font-family="Arial" font-weight="600" fill="#1e3a8a">航线规划</text>
+<rect x="450" y="100" width="150" height="70" rx="18" fill="#fff" stroke="#93c5fd" stroke-width="2"/>
+<text x="525.0" y="141.0" text-anchor="middle" font-size="18" font-family="Arial" font-weight="600" fill="#1e3a8a">素材接入</text>
+<rect x="650" y="100" width="180" height="70" rx="18" fill="#fff" stroke="#93c5fd" stroke-width="2"/>
+<text x="740.0" y="141.0" text-anchor="middle" font-size="18" font-family="Arial" font-weight="600" fill="#1e3a8a">AI与人工复核</text>
+<rect x="880" y="100" width="150" height="70" rx="18" fill="#fff" stroke="#93c5fd" stroke-width="2"/>
+<text x="955.0" y="141.0" text-anchor="middle" font-size="18" font-family="Arial" font-weight="600" fill="#1e3a8a">报告门禁</text>
+<rect x="250" y="260" width="150" height="70" rx="18" fill="#fff" stroke="#93c5fd" stroke-width="2"/>
+<text x="325.0" y="301.0" text-anchor="middle" font-size="18" font-family="Arial" font-weight="600" fill="#1e3a8a">整改工单</text>
+<rect x="500" y="260" width="150" height="70" rx="18" fill="#fff" stroke="#93c5fd" stroke-width="2"/>
+<text x="575.0" y="301.0" text-anchor="middle" font-size="18" font-family="Arial" font-weight="600" fill="#1e3a8a">复验关闭</text>
+<rect x="750" y="260" width="150" height="70" rx="18" fill="#fff" stroke="#93c5fd" stroke-width="2"/>
+<text x="825.0" y="301.0" text-anchor="middle" font-size="18" font-family="Arial" font-weight="600" fill="#1e3a8a">审计归档</text>
+<rect x="500" y="410" width="180" height="70" rx="18" fill="#fff" stroke="#93c5fd" stroke-width="2"/>
+<text x="590.0" y="451.0" text-anchor="middle" font-size="18" font-family="Arial" font-weight="600" fill="#1e3a8a">困难样本回流</text>
+<path d="M125.0,170 C125.0,135.0 325.0,135.0 325.0,100" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<path d="M325.0,170 C325.0,135.0 525.0,135.0 525.0,100" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<path d="M525.0,170 C525.0,135.0 740.0,135.0 740.0,100" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<path d="M740.0,170 C740.0,135.0 955.0,135.0 955.0,100" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<path d="M955.0,170 C955.0,215.0 325.0,215.0 325.0,260" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<path d="M325.0,330 C325.0,295.0 575.0,295.0 575.0,260" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<path d="M575.0,330 C575.0,295.0 825.0,295.0 825.0,260" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<path d="M740.0,170 C740.0,290.0 590.0,290.0 590.0,410" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<text x="665.0" y="285.0" font-size="13" font-family="Arial" fill="#475569">误检/漏检</text>
+<path d="M590.0,480 C590.0,290.0 740.0,290.0 740.0,100" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<text x="665.0" y="285.0" font-size="13" font-family="Arial" fill="#475569">新版本</text>
+</svg>

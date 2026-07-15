@@ -1,0 +1,19 @@
+stages:
+  train:
+    cmd: python inference_service/train_yolo.py --data ${data.path} --model ${train.model} --epochs ${train.epochs} --imgsz ${train.imgsz} --batch ${train.batch}
+    deps:
+      - inference_service/train_yolo.py
+      - ${data.path}
+    params:
+      - data
+      - train
+    outs:
+      - artifacts/ultralytics
+  evaluate:
+    cmd: python inference_service/evaluate_yolo.py --model artifacts/ultralytics/power-inspection/weights/best.pt --data ${data.path} --out artifacts/metrics.json
+    deps:
+      - inference_service/evaluate_yolo.py
+      - artifacts/ultralytics/power-inspection/weights/best.pt
+      - ${data.path}
+    metrics:
+      - artifacts/metrics.json

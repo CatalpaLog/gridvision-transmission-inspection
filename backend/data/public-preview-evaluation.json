@@ -1,0 +1,909 @@
+{
+  "runId": "RUN-CV-HEURISTIC-001",
+  "datasetVersion": "v1.0.0-public-preview",
+  "model": "CV-Heuristic Fallback 1.0.0",
+  "generatedAt": "2026-07-14",
+  "evaluationType": "image-level risk screening and weak object-overlap regression",
+  "sampleCount": 17,
+  "confusion": {
+    "tp": 10,
+    "fp": 1,
+    "tn": 0,
+    "fn": 6
+  },
+  "metrics": {
+    "precision": 0.9091,
+    "recall": 0.625,
+    "f1": 0.7407,
+    "objectHitRateAtIoU0.10": 0.1667,
+    "meanLatencyMs": 23.78,
+    "p95LatencyMs": 90.52
+  },
+  "rows": [
+    {
+      "sampleId": "dn_000",
+      "split": "train",
+      "groundTruthDefect": true,
+      "defectClasses": [
+        "pollution-flashover"
+      ],
+      "predictedDefect": true,
+      "rawConfidence": 0.8483,
+      "latencyMs": 22.75,
+      "predictedBoxes": [
+        {
+          "id": "MODEL-003",
+          "x": 0.0,
+          "y": 0.0,
+          "w": 100.0,
+          "h": 100.0,
+          "label": "疑似绝缘子异常热点",
+          "source": "模型推理",
+          "rawConfidence": 0.8483,
+          "confidence": 84.8
+        },
+        {
+          "id": "MODEL-002",
+          "x": 73.5,
+          "y": 0.0,
+          "w": 7.5,
+          "h": 3.75,
+          "label": "疑似绝缘子异常热点",
+          "source": "模型推理",
+          "rawConfidence": 0.6038,
+          "confidence": 60.4
+        },
+        {
+          "id": "MODEL-001",
+          "x": 92.75,
+          "y": 0.0,
+          "w": 4.25,
+          "h": 3.0,
+          "label": "疑似绝缘子异常热点",
+          "source": "模型推理",
+          "rawConfidence": 0.5764,
+          "confidence": 57.6
+        }
+      ],
+      "groundTruthBoxes": [
+        {
+          "x": 51.6,
+          "y": 51.351,
+          "w": 3.2,
+          "h": 3.904
+        },
+        {
+          "x": 54.8,
+          "y": 56.156,
+          "w": 3.0,
+          "h": 3.604
+        },
+        {
+          "x": 54.0,
+          "y": 68.769,
+          "w": 2.0,
+          "h": 2.703
+        },
+        {
+          "x": 54.4,
+          "y": 85.285,
+          "w": 2.4,
+          "h": 3.003
+        }
+      ],
+      "matchedDefectObjectsAtIoU0.10": 0,
+      "classificationOutcome": "TP"
+    },
+    {
+      "sampleId": "dn_001",
+      "split": "train",
+      "groundTruthDefect": true,
+      "defectClasses": [
+        "pollution-flashover"
+      ],
+      "predictedDefect": true,
+      "rawConfidence": 0.8675,
+      "latencyMs": 72.25,
+      "predictedBoxes": [
+        {
+          "id": "MODEL-003",
+          "x": 18.75,
+          "y": 40.98,
+          "w": 75.5,
+          "h": 21.8,
+          "label": "疑似绝缘子异常热点",
+          "source": "模型推理",
+          "rawConfidence": 0.8675,
+          "confidence": 86.8
+        },
+        {
+          "id": "MODEL-002",
+          "x": 12.0,
+          "y": 43.98,
+          "w": 2.75,
+          "h": 9.02,
+          "label": "疑似绝缘子异常热点",
+          "source": "模型推理",
+          "rawConfidence": 0.6018,
+          "confidence": 60.2
+        },
+        {
+          "id": "MODEL-001",
+          "x": 48.75,
+          "y": 88.72,
+          "w": 4.75,
+          "h": 6.77,
+          "label": "疑似绝缘子异常热点",
+          "source": "模型推理",
+          "rawConfidence": 0.5719,
+          "confidence": 57.2
+        }
+      ],
+      "groundTruthBoxes": [
+        {
+          "x": 1.8,
+          "y": 37.048,
+          "w": 5.4,
+          "h": 6.627
+        },
+        {
+          "x": 77.2,
+          "y": 39.458,
+          "w": 3.8,
+          "h": 7.229
+        },
+        {
+          "x": 62.8,
+          "y": 46.386,
+          "w": 5.0,
+          "h": 8.434
+        },
+        {
+          "x": 73.2,
+          "y": 46.988,
+          "w": 6.2,
+          "h": 7.53
+        },
+        {
+          "x": 51.0,
+          "y": 50.0,
+          "w": 5.2,
+          "h": 7.53
+        },
+        {
+          "x": 33.0,
+          "y": 50.602,
+          "w": 4.6,
+          "h": 5.422
+        }
+      ],
+      "matchedDefectObjectsAtIoU0.10": 0,
+      "classificationOutcome": "TP"
+    },
+    {
+      "sampleId": "dn_002",
+      "split": "train",
+      "groundTruthDefect": true,
+      "defectClasses": [
+        "pollution-flashover"
+      ],
+      "predictedDefect": true,
+      "rawConfidence": 0.5955,
+      "latencyMs": 3.58,
+      "predictedBoxes": [
+        {
+          "id": "MODEL-002",
+          "x": 40.25,
+          "y": 57.68,
+          "w": 7.25,
+          "h": 3.75,
+          "label": "疑似绝缘子异常热点",
+          "source": "模型推理",
+          "rawConfidence": 0.5955,
+          "confidence": 59.6
+        },
+        {
+          "id": "MODEL-004",
+          "x": 44.75,
+          "y": 43.07,
+          "w": 2.5,
+          "h": 2.62,
+          "label": "疑似绝缘子异常热点",
+          "source": "模型推理",
+          "rawConfidence": 0.5938,
+          "confidence": 59.4
+        },
+        {
+          "id": "MODEL-003",
+          "x": 41.0,
+          "y": 50.56,
+          "w": 6.5,
+          "h": 3.37,
+          "label": "疑似绝缘子异常热点",
+          "source": "模型推理",
+          "rawConfidence": 0.5911,
+          "confidence": 59.1
+        },
+        {
+          "id": "MODEL-001",
+          "x": 43.5,
+          "y": 65.17,
+          "w": 1.75,
+          "h": 3.37,
+          "label": "疑似绝缘子异常热点",
+          "source": "模型推理",
+          "rawConfidence": 0.5872,
+          "confidence": 58.7
+        },
+        {
+          "id": "MODEL-005",
+          "x": 6.25,
+          "y": 21.72,
+          "w": 2.5,
+          "h": 2.25,
+          "label": "疑似绝缘子异常热点",
+          "source": "模型推理",
+          "rawConfidence": 0.5658,
+          "confidence": 56.6
+        }
+      ],
+      "groundTruthBoxes": [
+        {
+          "x": 41.4,
+          "y": 1.201,
+          "w": 4.6,
+          "h": 5.706
+        },
+        {
+          "x": 41.4,
+          "y": 9.61,
+          "w": 4.0,
+          "h": 5.405
+        },
+        {
+          "x": 42.0,
+          "y": 17.417,
+          "w": 4.2,
+          "h": 6.306
+        },
+        {
+          "x": 44.6,
+          "y": 40.841,
+          "w": 2.8,
+          "h": 6.306
+        },
+        {
+          "x": 45.6,
+          "y": 47.748,
+          "w": 3.6,
+          "h": 6.006
+        },
+        {
+          "x": 43.4,
+          "y": 61.862,
+          "w": 5.6,
+          "h": 7.808
+        }
+      ],
+      "matchedDefectObjectsAtIoU0.10": 3,
+      "classificationOutcome": "TP"
+    },
+    {
+      "sampleId": "dn_003",
+      "split": "train",
+      "groundTruthDefect": true,
+      "defectClasses": [
+        "broken"
+      ],
+      "predictedDefect": true,
+      "rawConfidence": 0.6073,
+      "latencyMs": 3.43,
+      "predictedBoxes": [
+        {
+          "id": "MODEL-002",
+          "x": 0.0,
+          "y": 54.68,
+          "w": 2.0,
+          "h": 16.85,
+          "label": "疑似绝缘子异常热点",
+          "source": "模型推理",
+          "rawConfidence": 0.6073,
+          "confidence": 60.7
+        },
+        {
+          "id": "MODEL-001",
+          "x": 6.0,
+          "y": 61.42,
+          "w": 1.75,
+          "h": 4.12,
+          "label": "疑似绝缘子异常热点",
+          "source": "模型推理",
+          "rawConfidence": 0.5677,
+          "confidence": 56.8
+        }
+      ],
+      "groundTruthBoxes": [
+        {
+          "x": 54.2,
+          "y": 46.547,
+          "w": 6.6,
+          "h": 19.82
+        }
+      ],
+      "matchedDefectObjectsAtIoU0.10": 0,
+      "classificationOutcome": "TP"
+    },
+    {
+      "sampleId": "dn_004",
+      "split": "train",
+      "groundTruthDefect": true,
+      "defectClasses": [
+        "broken"
+      ],
+      "predictedDefect": true,
+      "rawConfidence": 0.6166,
+      "latencyMs": 2.52,
+      "predictedBoxes": [
+        {
+          "id": "MODEL-002",
+          "x": 46.0,
+          "y": 28.57,
+          "w": 4.0,
+          "h": 6.77,
+          "label": "疑似绝缘子异常热点",
+          "source": "模型推理",
+          "rawConfidence": 0.6166,
+          "confidence": 61.7
+        },
+        {
+          "id": "MODEL-001",
+          "x": 43.0,
+          "y": 35.71,
+          "w": 5.5,
+          "h": 11.65,
+          "label": "疑似绝缘子异常热点",
+          "source": "模型推理",
+          "rawConfidence": 0.6133,
+          "confidence": 61.3
+        }
+      ],
+      "groundTruthBoxes": [
+        {
+          "x": 40.4,
+          "y": 34.337,
+          "w": 12.2,
+          "h": 13.554
+        }
+      ],
+      "matchedDefectObjectsAtIoU0.10": 1,
+      "classificationOutcome": "TP"
+    },
+    {
+      "sampleId": "dn_005",
+      "split": "train",
+      "groundTruthDefect": true,
+      "defectClasses": [
+        "broken"
+      ],
+      "predictedDefect": false,
+      "rawConfidence": 0.146,
+      "latencyMs": 90.52,
+      "predictedBoxes": [],
+      "groundTruthBoxes": [
+        {
+          "x": 56.8,
+          "y": 34.94,
+          "w": 4.2,
+          "h": 6.325
+        }
+      ],
+      "matchedDefectObjectsAtIoU0.10": 0,
+      "classificationOutcome": "FN"
+    },
+    {
+      "sampleId": "dn_006",
+      "split": "train",
+      "groundTruthDefect": true,
+      "defectClasses": [
+        "broken"
+      ],
+      "predictedDefect": true,
+      "rawConfidence": 0.8338,
+      "latencyMs": 2.85,
+      "predictedBoxes": [
+        {
+          "id": "MODEL-001",
+          "x": 41.0,
+          "y": 21.72,
+          "w": 12.25,
+          "h": 78.28,
+          "label": "疑似绝缘子异常热点",
+          "source": "模型推理",
+          "rawConfidence": 0.8338,
+          "confidence": 83.4
+        }
+      ],
+      "groundTruthBoxes": [
+        {
+          "x": 44.2,
+          "y": 19.219,
+          "w": 8.2,
+          "h": 5.105
+        },
+        {
+          "x": 39.8,
+          "y": 72.973,
+          "w": 6.6,
+          "h": 6.907
+        }
+      ],
+      "matchedDefectObjectsAtIoU0.10": 0,
+      "classificationOutcome": "TP"
+    },
+    {
+      "sampleId": "dn_007",
+      "split": "train",
+      "groundTruthDefect": true,
+      "defectClasses": [
+        "broken"
+      ],
+      "predictedDefect": false,
+      "rawConfidence": 0.1462,
+      "latencyMs": 2.87,
+      "predictedBoxes": [],
+      "groundTruthBoxes": [
+        {
+          "x": 31.8,
+          "y": 44.277,
+          "w": 5.6,
+          "h": 10.843
+        },
+        {
+          "x": 44.4,
+          "y": 51.807,
+          "w": 4.4,
+          "h": 8.735
+        }
+      ],
+      "matchedDefectObjectsAtIoU0.10": 0,
+      "classificationOutcome": "FN"
+    },
+    {
+      "sampleId": "dn_008",
+      "split": "train",
+      "groundTruthDefect": true,
+      "defectClasses": [
+        "broken"
+      ],
+      "predictedDefect": true,
+      "rawConfidence": 0.8603,
+      "latencyMs": 3.25,
+      "predictedBoxes": [
+        {
+          "id": "MODEL-003",
+          "x": 0.0,
+          "y": 68.42,
+          "w": 41.0,
+          "h": 31.58,
+          "label": "疑似绝缘子异常热点",
+          "source": "模型推理",
+          "rawConfidence": 0.8603,
+          "confidence": 86.0
+        },
+        {
+          "id": "MODEL-001",
+          "x": 0.0,
+          "y": 77.44,
+          "w": 13.0,
+          "h": 11.28,
+          "label": "疑似绝缘子异常热点",
+          "source": "模型推理",
+          "rawConfidence": 0.6396,
+          "confidence": 64.0
+        },
+        {
+          "id": "MODEL-004",
+          "x": 8.25,
+          "y": 62.03,
+          "w": 13.0,
+          "h": 9.77,
+          "label": "疑似绝缘子异常热点",
+          "source": "模型推理",
+          "rawConfidence": 0.6273,
+          "confidence": 62.7
+        },
+        {
+          "id": "MODEL-002",
+          "x": 3.25,
+          "y": 72.56,
+          "w": 2.0,
+          "h": 4.89,
+          "label": "疑似绝缘子异常热点",
+          "source": "模型推理",
+          "rawConfidence": 0.5908,
+          "confidence": 59.1
+        },
+        {
+          "id": "MODEL-005",
+          "x": 3.25,
+          "y": 48.5,
+          "w": 4.75,
+          "h": 12.78,
+          "label": "疑似绝缘子异常热点",
+          "source": "模型推理",
+          "rawConfidence": 0.5905,
+          "confidence": 59.0
+        }
+      ],
+      "groundTruthBoxes": [
+        {
+          "x": 50.2,
+          "y": 38.554,
+          "w": 12.8,
+          "h": 10.542
+        },
+        {
+          "x": 50.4,
+          "y": 56.024,
+          "w": 10.6,
+          "h": 10.843
+        },
+        {
+          "x": 47.2,
+          "y": 73.193,
+          "w": 11.6,
+          "h": 11.446
+        }
+      ],
+      "matchedDefectObjectsAtIoU0.10": 0,
+      "classificationOutcome": "TP"
+    },
+    {
+      "sampleId": "dn_009",
+      "split": "train",
+      "groundTruthDefect": true,
+      "defectClasses": [
+        "broken"
+      ],
+      "predictedDefect": false,
+      "rawConfidence": 0.1456,
+      "latencyMs": 2.95,
+      "predictedBoxes": [],
+      "groundTruthBoxes": [
+        {
+          "x": 39.2,
+          "y": 59.036,
+          "w": 4.0,
+          "h": 6.928
+        }
+      ],
+      "matchedDefectObjectsAtIoU0.10": 0,
+      "classificationOutcome": "FN"
+    },
+    {
+      "sampleId": "dn_010",
+      "split": "train",
+      "groundTruthDefect": true,
+      "defectClasses": [
+        "pollution-flashover"
+      ],
+      "predictedDefect": true,
+      "rawConfidence": 0.6478,
+      "latencyMs": 89.65,
+      "predictedBoxes": [
+        {
+          "id": "MODEL-007",
+          "x": 46.25,
+          "y": 39.18,
+          "w": 7.75,
+          "h": 4.48,
+          "label": "疑似绝缘子异常热点",
+          "source": "模型推理",
+          "rawConfidence": 0.6478,
+          "confidence": 64.8
+        },
+        {
+          "id": "MODEL-002",
+          "x": 49.0,
+          "y": 78.73,
+          "w": 2.25,
+          "h": 2.24,
+          "label": "疑似绝缘子异常热点",
+          "source": "模型推理",
+          "rawConfidence": 0.6468,
+          "confidence": 64.7
+        },
+        {
+          "id": "MODEL-001",
+          "x": 48.0,
+          "y": 85.82,
+          "w": 4.0,
+          "h": 2.61,
+          "label": "疑似绝缘子异常热点",
+          "source": "模型推理",
+          "rawConfidence": 0.6452,
+          "confidence": 64.5
+        },
+        {
+          "id": "MODEL-005",
+          "x": 46.25,
+          "y": 55.22,
+          "w": 7.75,
+          "h": 4.48,
+          "label": "疑似绝缘子异常热点",
+          "source": "模型推理",
+          "rawConfidence": 0.6449,
+          "confidence": 64.5
+        },
+        {
+          "id": "MODEL-006",
+          "x": 47.0,
+          "y": 47.39,
+          "w": 6.5,
+          "h": 3.73,
+          "label": "疑似绝缘子异常热点",
+          "source": "模型推理",
+          "rawConfidence": 0.6433,
+          "confidence": 64.3
+        },
+        {
+          "id": "MODEL-003",
+          "x": 46.75,
+          "y": 70.52,
+          "w": 6.75,
+          "h": 3.73,
+          "label": "疑似绝缘子异常热点",
+          "source": "模型推理",
+          "rawConfidence": 0.6395,
+          "confidence": 64.0
+        },
+        {
+          "id": "MODEL-008",
+          "x": 49.0,
+          "y": 30.97,
+          "w": 6.0,
+          "h": 4.85,
+          "label": "疑似绝缘子异常热点",
+          "source": "模型推理",
+          "rawConfidence": 0.6318,
+          "confidence": 63.2
+        },
+        {
+          "id": "MODEL-004",
+          "x": 46.5,
+          "y": 63.06,
+          "w": 7.0,
+          "h": 3.73,
+          "label": "疑似绝缘子异常热点",
+          "source": "模型推理",
+          "rawConfidence": 0.6139,
+          "confidence": 61.4
+        }
+      ],
+      "groundTruthBoxes": [
+        {
+          "x": 44.6,
+          "y": 29.341,
+          "w": 5.2,
+          "h": 5.689
+        },
+        {
+          "x": 52.4,
+          "y": 44.91,
+          "w": 3.4,
+          "h": 3.892
+        },
+        {
+          "x": 48.8,
+          "y": 62.275,
+          "w": 3.0,
+          "h": 5.09
+        },
+        {
+          "x": 51.8,
+          "y": 75.449,
+          "w": 3.8,
+          "h": 3.293
+        },
+        {
+          "x": 51.0,
+          "y": 84.731,
+          "w": 3.6,
+          "h": 3.892
+        }
+      ],
+      "matchedDefectObjectsAtIoU0.10": 2,
+      "classificationOutcome": "TP"
+    },
+    {
+      "sampleId": "dn_011",
+      "split": "train",
+      "groundTruthDefect": false,
+      "defectClasses": [],
+      "predictedDefect": true,
+      "rawConfidence": 0.8316,
+      "latencyMs": 4.05,
+      "predictedBoxes": [
+        {
+          "id": "MODEL-001",
+          "x": 47.0,
+          "y": 44.19,
+          "w": 11.0,
+          "h": 53.93,
+          "label": "疑似绝缘子异常热点",
+          "source": "模型推理",
+          "rawConfidence": 0.8316,
+          "confidence": 83.2
+        }
+      ],
+      "groundTruthBoxes": [],
+      "matchedDefectObjectsAtIoU0.10": 0,
+      "classificationOutcome": "FP"
+    },
+    {
+      "sampleId": "dn_012",
+      "split": "val",
+      "groundTruthDefect": true,
+      "defectClasses": [
+        "pollution-flashover"
+      ],
+      "predictedDefect": false,
+      "rawConfidence": 0.1635,
+      "latencyMs": 2.86,
+      "predictedBoxes": [],
+      "groundTruthBoxes": [
+        {
+          "x": 65.6,
+          "y": 26.727,
+          "w": 5.0,
+          "h": 7.207
+        }
+      ],
+      "matchedDefectObjectsAtIoU0.10": 0,
+      "classificationOutcome": "FN"
+    },
+    {
+      "sampleId": "dn_013",
+      "split": "val",
+      "groundTruthDefect": true,
+      "defectClasses": [
+        "broken"
+      ],
+      "predictedDefect": false,
+      "rawConfidence": 0.1118,
+      "latencyMs": 90.74,
+      "predictedBoxes": [],
+      "groundTruthBoxes": [
+        {
+          "x": 38.8,
+          "y": 41.265,
+          "w": 12.8,
+          "h": 5.723
+        }
+      ],
+      "matchedDefectObjectsAtIoU0.10": 0,
+      "classificationOutcome": "FN"
+    },
+    {
+      "sampleId": "dn_014",
+      "split": "val",
+      "groundTruthDefect": true,
+      "defectClasses": [
+        "pollution-flashover"
+      ],
+      "predictedDefect": true,
+      "rawConfidence": 0.6042,
+      "latencyMs": 3.55,
+      "predictedBoxes": [
+        {
+          "id": "MODEL-001",
+          "x": 47.25,
+          "y": 36.33,
+          "w": 3.5,
+          "h": 10.11,
+          "label": "疑似绝缘子异常热点",
+          "source": "模型推理",
+          "rawConfidence": 0.6042,
+          "confidence": 60.4
+        }
+      ],
+      "groundTruthBoxes": [
+        {
+          "x": 46.2,
+          "y": 37.538,
+          "w": 10.6,
+          "h": 12.312
+        },
+        {
+          "x": 56.2,
+          "y": 77.177,
+          "w": 4.4,
+          "h": 6.907
+        },
+        {
+          "x": 65.4,
+          "y": 93.093,
+          "w": 3.6,
+          "h": 6.907
+        }
+      ],
+      "matchedDefectObjectsAtIoU0.10": 1,
+      "classificationOutcome": "TP"
+    },
+    {
+      "sampleId": "dn_015",
+      "split": "test",
+      "groundTruthDefect": true,
+      "defectClasses": [
+        "pollution-flashover"
+      ],
+      "predictedDefect": true,
+      "rawConfidence": 0.8709,
+      "latencyMs": 3.36,
+      "predictedBoxes": [
+        {
+          "id": "MODEL-001",
+          "x": 41.0,
+          "y": 0.0,
+          "w": 10.25,
+          "h": 95.88,
+          "label": "疑似绝缘子异常热点",
+          "source": "模型推理",
+          "rawConfidence": 0.8709,
+          "confidence": 87.1
+        }
+      ],
+      "groundTruthBoxes": [
+        {
+          "x": 45.4,
+          "y": 11.712,
+          "w": 2.2,
+          "h": 4.805
+        },
+        {
+          "x": 45.2,
+          "y": 24.925,
+          "w": 2.6,
+          "h": 6.006
+        },
+        {
+          "x": 47.8,
+          "y": 42.042,
+          "w": 3.0,
+          "h": 3.303
+        },
+        {
+          "x": 43.6,
+          "y": 68.168,
+          "w": 2.8,
+          "h": 6.306
+        }
+      ],
+      "matchedDefectObjectsAtIoU0.10": 0,
+      "classificationOutcome": "TP"
+    },
+    {
+      "sampleId": "dn_016",
+      "split": "test",
+      "groundTruthDefect": true,
+      "defectClasses": [
+        "broken"
+      ],
+      "predictedDefect": false,
+      "rawConfidence": 0.1407,
+      "latencyMs": 3.1,
+      "predictedBoxes": [],
+      "groundTruthBoxes": [
+        {
+          "x": 48.0,
+          "y": 53.453,
+          "w": 5.2,
+          "h": 6.306
+        }
+      ],
+      "matchedDefectObjectsAtIoU0.10": 0,
+      "classificationOutcome": "FN"
+    }
+  ],
+  "conclusion": "固定强标注集回归结果显示，召回率与目标定位命中率未达到模型准入阈值；该模型保持开发阶段，误检与漏检样本进入困难样本治理。"
+}

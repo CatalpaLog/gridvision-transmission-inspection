@@ -1,0 +1,12 @@
+# Default owner
+* @CatalpaLog
+
+# Security-sensitive components
+/backend/security.js @CatalpaLog
+/backend/server.js @CatalpaLog
+/backend/lifecycle.js @CatalpaLog
+/scripts/bootstrap-security.mjs @CatalpaLog
+/scripts/security-check.mjs @CatalpaLog
+/.github/workflows/ @CatalpaLog
+/SECURITY.md @CatalpaLog
+/docs/07_SECURITY/ @CatalpaLog

@@ -1,0 +1,79 @@
+{
+  "benchmarkType": "deterministic_image_regression",
+  "dataset": {
+    "size": 36,
+    "positive": 18,
+    "negative": 18,
+    "seed": 20260714
+  },
+  "model": "CV-Heuristic Fallback 1.0.0",
+  "curves": [
+    {
+      "threshold": 0.45,
+      "tp": 0,
+      "fp": 0,
+      "tn": 18,
+      "fn": 18,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    {
+      "threshold": 0.55,
+      "tp": 0,
+      "fp": 0,
+      "tn": 18,
+      "fn": 18,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    {
+      "threshold": 0.65,
+      "tp": 0,
+      "fp": 0,
+      "tn": 18,
+      "fn": 18,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    {
+      "threshold": 0.75,
+      "tp": 0,
+      "fp": 0,
+      "tn": 18,
+      "fn": 18,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    {
+      "threshold": 0.85,
+      "tp": 0,
+      "fp": 0,
+      "tn": 18,
+      "fn": 18,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    }
+  ],
+  "recommendedThreshold": 0.45,
+  "recommendedMetrics": {
+    "threshold": 0.45,
+    "tp": 0,
+    "fp": 0,
+    "tn": 18,
+    "fn": 18,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+  },
+  "latencyMs": {
+    "mean": 825.24,
+    "p95": 805.4,
+    "max": 2800.47
+  },
+  "evaluationScope": "确定性回归样本用于验证推理接口、阈值计算与时延回归，不纳入业务模型效果结论。"
+}

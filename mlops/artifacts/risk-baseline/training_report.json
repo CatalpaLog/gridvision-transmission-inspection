@@ -1,0 +1,824 @@
+{
+  "generatedAt": "2026-07-14",
+  "datasetVersion": "v2.0.0-public-evidence",
+  "protocol": {
+    "train": "IDID train强标注 + GZ前8张弱标签；增强版仅增加train父样本派生图",
+    "validation": "IDID val/test + GZ后4张，未进入训练",
+    "crossSource": "EPRI + Broken Insulators + Powerline，共35张弱标签",
+    "leakage": "父样本与派生样本不跨集合"
+  },
+  "runs": [
+    {
+      "runId": "RUN-RISK-RAW-ONLY-001",
+      "name": "raw_only",
+      "provider": "sklearn_local_real_training",
+      "model": "HOG+HSV+LogisticRegression",
+      "modelHash": "sha256:a750cc901e9f7d9597c5319d7087670018cffd6f66d7ddf98bcea771bb325725",
+      "trainSamples": 20,
+      "trainStrong": 12,
+      "trainWeak": 8,
+      "trainDerived": 0,
+      "validation": {
+        "samples": 9,
+        "positives": 8,
+        "negatives": 1,
+        "tp": 7,
+        "fp": 0,
+        "tn": 1,
+        "fn": 1,
+        "accuracy": 0.8889,
+        "precision": 1.0,
+        "recall": 0.875,
+        "f1": 0.9333,
+        "rocAuc": 1.0,
+        "meanLatencyMs": 10.94,
+        "p95LatencyMs": 47.8,
+        "rows": [
+          {
+            "sampleId": "strong_dn_012",
+            "source": "idid_strong",
+            "groundTruth": 1,
+            "score": 0.9754,
+            "prediction": 1,
+            "outcome": "TP"
+          },
+          {
+            "sampleId": "strong_dn_013",
+            "source": "idid_strong",
+            "groundTruth": 1,
+            "score": 0.9966,
+            "prediction": 1,
+            "outcome": "TP"
+          },
+          {
+            "sampleId": "strong_dn_014",
+            "source": "idid_strong",
+            "groundTruth": 1,
+            "score": 0.9531,
+            "prediction": 1,
+            "outcome": "TP"
+          },
+          {
+            "sampleId": "strong_dn_015",
+            "source": "idid_strong",
+            "groundTruth": 1,
+            "score": 0.9995,
+            "prediction": 1,
+            "outcome": "TP"
+          },
+          {
+            "sampleId": "strong_dn_016",
+            "source": "idid_strong",
+            "groundTruth": 1,
+            "score": 0.8975,
+            "prediction": 1,
+            "outcome": "TP"
+          },
+          {
+            "sampleId": "roboflow_gz_08",
+            "source": "roboflow_gz",
+            "groundTruth": 1,
+            "score": 0.9729,
+            "prediction": 1,
+            "outcome": "TP"
+          },
+          {
+            "sampleId": "roboflow_gz_09",
+            "source": "roboflow_gz",
+            "groundTruth": 1,
+            "score": 0.1352,
+            "prediction": 0,
+            "outcome": "FN"
+          },
+          {
+            "sampleId": "roboflow_gz_10",
+            "source": "roboflow_gz",
+            "groundTruth": 0,
+            "score": 0.1049,
+            "prediction": 0,
+            "outcome": "TN"
+          },
+          {
+            "sampleId": "roboflow_gz_11",
+            "source": "roboflow_gz",
+            "groundTruth": 1,
+            "score": 0.9986,
+            "prediction": 1,
+            "outcome": "TP"
+          }
+        ]
+      },
+      "crossSource": {
+        "samples": 35,
+        "positives": 31,
+        "negatives": 4,
+        "tp": 22,
+        "fp": 2,
+        "tn": 2,
+        "fn": 9,
+        "accuracy": 0.6857,
+        "precision": 0.9167,
+        "recall": 0.7097,
+        "f1": 0.8,
+        "rocAuc": 0.75,
+        "meanLatencyMs": 8.77,
+        "p95LatencyMs": 76.61,
+        "rows": [
+          {
+            "sampleId": "epri_00",
+            "source": "epri",
+            "groundTruth": 1,
+            "score": 1.0,
+            "prediction": 1,
+            "outcome": "TP"
+          },
+          {
+            "sampleId": "epri_01",
+            "source": "epri",
+            "groundTruth": 1,
+            "score": 0.1818,
+            "prediction": 0,
+            "outcome": "FN"
+          },
+          {
+            "sampleId": "epri_02",
+            "source": "epri",
+            "groundTruth": 1,
+            "score": 0.9631,
+            "prediction": 1,
+            "outcome": "TP"
+          },
+          {
+            "sampleId": "epri_03",
+            "source": "epri",
+            "groundTruth": 1,
+            "score": 0.8027,
+            "prediction": 1,
+            "outcome": "TP"
+          },
+          {
+            "sampleId": "epri_04",
+            "source": "epri",
+            "groundTruth": 1,
+            "score": 0.9934,
+            "prediction": 1,
+            "outcome": "TP"
+          },
+          {
+            "sampleId": "epri_05",
+            "source": "epri",
+            "groundTruth": 1,
+            "score": 0.7555,
+            "prediction": 1,
+            "outcome": "TP"
+          },
+          {
+            "sampleId": "epri_06",
+            "source": "epri",
+            "groundTruth": 1,
+            "score": 0.9971,
+            "prediction": 1,
+            "outcome": "TP"
+          },
+          {
+            "sampleId": "epri_07",
+            "source": "epri",
+            "groundTruth": 1,
+            "score": 0.9904,
+            "prediction": 1,
+            "outcome": "TP"
+          },
+          {
+            "sampleId": "epri_08",
+            "source": "epri",
+            "groundTruth": 1,
+            "score": 0.9996,
+            "prediction": 1,
+            "outcome": "TP"
+          },
+          {
+            "sampleId": "epri_09",
+            "source": "epri",
+            "groundTruth": 1,
+            "score": 0.9981,
+            "prediction": 1,
+            "outcome": "TP"
+          },
+          {
+            "sampleId": "epri_10",
+            "source": "epri",
+            "groundTruth": 1,
+            "score": 0.9042,
+            "prediction": 1,
+            "outcome": "TP"
+          },
+          {
+            "sampleId": "broken_00",
+            "source": "broken",
+            "groundTruth": 1,
+            "score": 0.9673,
+            "prediction": 1,
+            "outcome": "TP"
+          },
+          {
+            "sampleId": "broken_01",
+            "source": "broken",
+            "groundTruth": 1,
+            "score": 0.8808,
+            "prediction": 1,
+            "outcome": "TP"
+          },
+          {
+            "sampleId": "broken_02",
+            "source": "broken",
+            "groundTruth": 1,
+            "score": 0.9985,
+            "prediction": 1,
+            "outcome": "TP"
+          },
+          {
+            "sampleId": "broken_03",
+            "source": "broken",
+            "groundTruth": 1,
+            "score": 0.9282,
+            "prediction": 1,
+            "outcome": "TP"
+          },
+          {
+            "sampleId": "broken_04",
+            "source": "broken",
+            "groundTruth": 1,
+            "score": 0.0007,
+            "prediction": 0,
+            "outcome": "FN"
+          },
+          {
+            "sampleId": "broken_05",
+            "source": "broken",
+            "groundTruth": 1,
+            "score": 0.998,
+            "prediction": 1,
+            "outcome": "TP"
+          },
+          {
+            "sampleId": "broken_06",
+            "source": "broken",
+            "groundTruth": 1,
+            "score": 0.0286,
+            "prediction": 0,
+            "outcome": "FN"
+          },
+          {
+            "sampleId": "broken_07",
+            "source": "broken",
+            "groundTruth": 1,
+            "score": 0.9985,
+            "prediction": 1,
+            "outcome": "TP"
+          },
+          {
+            "sampleId": "broken_08",
+            "source": "broken",
+            "groundTruth": 1,
+            "score": 0.0016,
+            "prediction": 0,
+            "outcome": "FN"
+          },
+          {
+            "sampleId": "broken_09",
+            "source": "broken",
+            "groundTruth": 1,
+            "score": 0.952,
+            "prediction": 1,
+            "outcome": "TP"
+          },
+          {
+            "sampleId": "broken_10",
+            "source": "broken",
+            "groundTruth": 1,
+            "score": 0.4289,
+            "prediction": 0,
+            "outcome": "FN"
+          },
+          {
+            "sampleId": "broken_11",
+            "source": "broken",
+            "groundTruth": 1,
+            "score": 0.9957,
+            "prediction": 1,
+            "outcome": "TP"
+          },
+          {
+            "sampleId": "powerline_00",
+            "source": "powerline",
+            "groundTruth": 1,
+            "score": 0.9103,
+            "prediction": 1,
+            "outcome": "TP"
+          },
+          {
+            "sampleId": "powerline_01",
+            "source": "powerline",
+            "groundTruth": 1,
+            "score": 0.5583,
+            "prediction": 1,
+            "outcome": "TP"
+          },
+          {
+            "sampleId": "powerline_02",
+            "source": "powerline",
+            "groundTruth": 1,
+            "score": 0.2985,
+            "prediction": 0,
+            "outcome": "FN"
+          },
+          {
+            "sampleId": "powerline_03",
+            "source": "powerline",
+            "groundTruth": 1,
+            "score": 0.3136,
+            "prediction": 0,
+            "outcome": "FN"
+          },
+          {
+            "sampleId": "powerline_04",
+            "source": "powerline",
+            "groundTruth": 0,
+            "score": 0.0022,
+            "prediction": 0,
+            "outcome": "TN"
+          },
+          {
+            "sampleId": "powerline_05",
+            "source": "powerline",
+            "groundTruth": 1,
+            "score": 0.9591,
+            "prediction": 1,
+            "outcome": "TP"
+          },
+          {
+            "sampleId": "powerline_06",
+            "source": "powerline",
+            "groundTruth": 1,
+            "score": 0.578,
+            "prediction": 1,
+            "outcome": "TP"
+          },
+          {
+            "sampleId": "powerline_07",
+            "source": "powerline",
+            "groundTruth": 1,
+            "score": 0.2612,
+            "prediction": 0,
+            "outcome": "FN"
+          },
+          {
+            "sampleId": "powerline_08",
+            "source": "powerline",
+            "groundTruth": 0,
+            "score": 0.5912,
+            "prediction": 1,
+            "outcome": "FP"
+          },
+          {
+            "sampleId": "powerline_09",
+            "source": "powerline",
+            "groundTruth": 0,
+            "score": 0.7496,
+            "prediction": 1,
+            "outcome": "FP"
+          },
+          {
+            "sampleId": "powerline_10",
+            "source": "powerline",
+            "groundTruth": 1,
+            "score": 0.1408,
+            "prediction": 0,
+            "outcome": "FN"
+          },
+          {
+            "sampleId": "powerline_11",
+            "source": "powerline",
+            "groundTruth": 0,
+            "score": 0.3087,
+            "prediction": 0,
+            "outcome": "TN"
+          }
+        ]
+      },
+      "threshold": 0.5,
+      "code": "inference_service/train_risk_baseline.py",
+      "limitations": [
+        "这是图片级巡检风险基线，不是目标检测模型",
+        "跨来源指标使用公开页面弱标签，只能作为探索性迁移证据",
+        "样本规模小，不能作为生产模型效果结论"
+      ]
+    },
+    {
+      "runId": "RUN-RISK-SCENARIO-AUGMENTED-001",
+      "name": "scenario_augmented",
+      "provider": "sklearn_local_real_training",
+      "model": "HOG+HSV+LogisticRegression",
+      "modelHash": "sha256:8bd169d7fb18bbdaa6c9d85c3de8d57dc27dac89e8337485fad7e70d08ffa290",
+      "trainSamples": 56,
+      "trainStrong": 12,
+      "trainWeak": 8,
+      "trainDerived": 36,
+      "validation": {
+        "samples": 9,
+        "positives": 8,
+        "negatives": 1,
+        "tp": 7,
+        "fp": 0,
+        "tn": 1,
+        "fn": 1,
+        "accuracy": 0.8889,
+        "precision": 1.0,
+        "recall": 0.875,
+        "f1": 0.9333,
+        "rocAuc": 1.0,
+        "meanLatencyMs": 20.72,
+        "p95LatencyMs": 85.48,
+        "rows": [
+          {
+            "sampleId": "strong_dn_012",
+            "source": "idid_strong",
+            "groundTruth": 1,
+            "score": 0.9865,
+            "prediction": 1,
+            "outcome": "TP"
+          },
+          {
+            "sampleId": "strong_dn_013",
+            "source": "idid_strong",
+            "groundTruth": 1,
+            "score": 0.9976,
+            "prediction": 1,
+            "outcome": "TP"
+          },
+          {
+            "sampleId": "strong_dn_014",
+            "source": "idid_strong",
+            "groundTruth": 1,
+            "score": 0.9468,
+            "prediction": 1,
+            "outcome": "TP"
+          },
+          {
+            "sampleId": "strong_dn_015",
+            "source": "idid_strong",
+            "groundTruth": 1,
+            "score": 0.9997,
+            "prediction": 1,
+            "outcome": "TP"
+          },
+          {
+            "sampleId": "strong_dn_016",
+            "source": "idid_strong",
+            "groundTruth": 1,
+            "score": 0.9154,
+            "prediction": 1,
+            "outcome": "TP"
+          },
+          {
+            "sampleId": "roboflow_gz_08",
+            "source": "roboflow_gz",
+            "groundTruth": 1,
+            "score": 0.9789,
+            "prediction": 1,
+            "outcome": "TP"
+          },
+          {
+            "sampleId": "roboflow_gz_09",
+            "source": "roboflow_gz",
+            "groundTruth": 1,
+            "score": 0.1633,
+            "prediction": 0,
+            "outcome": "FN"
+          },
+          {
+            "sampleId": "roboflow_gz_10",
+            "source": "roboflow_gz",
+            "groundTruth": 0,
+            "score": 0.0885,
+            "prediction": 0,
+            "outcome": "TN"
+          },
+          {
+            "sampleId": "roboflow_gz_11",
+            "source": "roboflow_gz",
+            "groundTruth": 1,
+            "score": 0.9989,
+            "prediction": 1,
+            "outcome": "TP"
+          }
+        ]
+      },
+      "crossSource": {
+        "samples": 35,
+        "positives": 31,
+        "negatives": 4,
+        "tp": 22,
+        "fp": 2,
+        "tn": 2,
+        "fn": 9,
+        "accuracy": 0.6857,
+        "precision": 0.9167,
+        "recall": 0.7097,
+        "f1": 0.8,
+        "rocAuc": 0.7823,
+        "meanLatencyMs": 8.88,
+        "p95LatencyMs": 75.2,
+        "rows": [
+          {
+            "sampleId": "epri_00",
+            "source": "epri",
+            "groundTruth": 1,
+            "score": 1.0,
+            "prediction": 1,
+            "outcome": "TP"
+          },
+          {
+            "sampleId": "epri_01",
+            "source": "epri",
+            "groundTruth": 1,
+            "score": 0.2164,
+            "prediction": 0,
+            "outcome": "FN"
+          },
+          {
+            "sampleId": "epri_02",
+            "source": "epri",
+            "groundTruth": 1,
+            "score": 0.9715,
+            "prediction": 1,
+            "outcome": "TP"
+          },
+          {
+            "sampleId": "epri_03",
+            "source": "epri",
+            "groundTruth": 1,
+            "score": 0.8124,
+            "prediction": 1,
+            "outcome": "TP"
+          },
+          {
+            "sampleId": "epri_04",
+            "source": "epri",
+            "groundTruth": 1,
+            "score": 0.994,
+            "prediction": 1,
+            "outcome": "TP"
+          },
+          {
+            "sampleId": "epri_05",
+            "source": "epri",
+            "groundTruth": 1,
+            "score": 0.7717,
+            "prediction": 1,
+            "outcome": "TP"
+          },
+          {
+            "sampleId": "epri_06",
+            "source": "epri",
+            "groundTruth": 1,
+            "score": 0.9985,
+            "prediction": 1,
+            "outcome": "TP"
+          },
+          {
+            "sampleId": "epri_07",
+            "source": "epri",
+            "groundTruth": 1,
+            "score": 0.9923,
+            "prediction": 1,
+            "outcome": "TP"
+          },
+          {
+            "sampleId": "epri_08",
+            "source": "epri",
+            "groundTruth": 1,
+            "score": 0.9998,
+            "prediction": 1,
+            "outcome": "TP"
+          },
+          {
+            "sampleId": "epri_09",
+            "source": "epri",
+            "groundTruth": 1,
+            "score": 0.998,
+            "prediction": 1,
+            "outcome": "TP"
+          },
+          {
+            "sampleId": "epri_10",
+            "source": "epri",
+            "groundTruth": 1,
+            "score": 0.8983,
+            "prediction": 1,
+            "outcome": "TP"
+          },
+          {
+            "sampleId": "broken_00",
+            "source": "broken",
+            "groundTruth": 1,
+            "score": 0.9631,
+            "prediction": 1,
+            "outcome": "TP"
+          },
+          {
+            "sampleId": "broken_01",
+            "source": "broken",
+            "groundTruth": 1,
+            "score": 0.9026,
+            "prediction": 1,
+            "outcome": "TP"
+          },
+          {
+            "sampleId": "broken_02",
+            "source": "broken",
+            "groundTruth": 1,
+            "score": 0.9992,
+            "prediction": 1,
+            "outcome": "TP"
+          },
+          {
+            "sampleId": "broken_03",
+            "source": "broken",
+            "groundTruth": 1,
+            "score": 0.9653,
+            "prediction": 1,
+            "outcome": "TP"
+          },
+          {
+            "sampleId": "broken_04",
+            "source": "broken",
+            "groundTruth": 1,
+            "score": 0.0012,
+            "prediction": 0,
+            "outcome": "FN"
+          },
+          {
+            "sampleId": "broken_05",
+            "source": "broken",
+            "groundTruth": 1,
+            "score": 0.9985,
+            "prediction": 1,
+            "outcome": "TP"
+          },
+          {
+            "sampleId": "broken_06",
+            "source": "broken",
+            "groundTruth": 1,
+            "score": 0.03,
+            "prediction": 0,
+            "outcome": "FN"
+          },
+          {
+            "sampleId": "broken_07",
+            "source": "broken",
+            "groundTruth": 1,
+            "score": 0.9992,
+            "prediction": 1,
+            "outcome": "TP"
+          },
+          {
+            "sampleId": "broken_08",
+            "source": "broken",
+            "groundTruth": 1,
+            "score": 0.0022,
+            "prediction": 0,
+            "outcome": "FN"
+          },
+          {
+            "sampleId": "broken_09",
+            "source": "broken",
+            "groundTruth": 1,
+            "score": 0.9603,
+            "prediction": 1,
+            "outcome": "TP"
+          },
+          {
+            "sampleId": "broken_10",
+            "source": "broken",
+            "groundTruth": 1,
+            "score": 0.3897,
+            "prediction": 0,
+            "outcome": "FN"
+          },
+          {
+            "sampleId": "broken_11",
+            "source": "broken",
+            "groundTruth": 1,
+            "score": 0.9965,
+            "prediction": 1,
+            "outcome": "TP"
+          },
+          {
+            "sampleId": "powerline_00",
+            "source": "powerline",
+            "groundTruth": 1,
+            "score": 0.9546,
+            "prediction": 1,
+            "outcome": "TP"
+          },
+          {
+            "sampleId": "powerline_01",
+            "source": "powerline",
+            "groundTruth": 1,
+            "score": 0.7261,
+            "prediction": 1,
+            "outcome": "TP"
+          },
+          {
+            "sampleId": "powerline_02",
+            "source": "powerline",
+            "groundTruth": 1,
+            "score": 0.3528,
+            "prediction": 0,
+            "outcome": "FN"
+          },
+          {
+            "sampleId": "powerline_03",
+            "source": "powerline",
+            "groundTruth": 1,
+            "score": 0.3675,
+            "prediction": 0,
+            "outcome": "FN"
+          },
+          {
+            "sampleId": "powerline_04",
+            "source": "powerline",
+            "groundTruth": 0,
+            "score": 0.002,
+            "prediction": 0,
+            "outcome": "TN"
+          },
+          {
+            "sampleId": "powerline_05",
+            "source": "powerline",
+            "groundTruth": 1,
+            "score": 0.9632,
+            "prediction": 1,
+            "outcome": "TP"
+          },
+          {
+            "sampleId": "powerline_06",
+            "source": "powerline",
+            "groundTruth": 1,
+            "score": 0.5727,
+            "prediction": 1,
+            "outcome": "TP"
+          },
+          {
+            "sampleId": "powerline_07",
+            "source": "powerline",
+            "groundTruth": 1,
+            "score": 0.2194,
+            "prediction": 0,
+            "outcome": "FN"
+          },
+          {
+            "sampleId": "powerline_08",
+            "source": "powerline",
+            "groundTruth": 0,
+            "score": 0.5702,
+            "prediction": 1,
+            "outcome": "FP"
+          },
+          {
+            "sampleId": "powerline_09",
+            "source": "powerline",
+            "groundTruth": 0,
+            "score": 0.762,
+            "prediction": 1,
+            "outcome": "FP"
+          },
+          {
+            "sampleId": "powerline_10",
+            "source": "powerline",
+            "groundTruth": 1,
+            "score": 0.1209,
+            "prediction": 0,
+            "outcome": "FN"
+          },
+          {
+            "sampleId": "powerline_11",
+            "source": "powerline",
+            "groundTruth": 0,
+            "score": 0.2701,
+            "prediction": 0,
+            "outcome": "TN"
+          }
+        ]
+      },
+      "threshold": 0.5,
+      "code": "inference_service/train_risk_baseline.py",
+      "limitations": [
+        "这是图片级巡检风险基线，不是目标检测模型",
+        "跨来源指标使用公开页面弱标签，只能作为探索性迁移证据",
+        "样本规模小，不能作为生产模型效果结论"
+      ]
+    }
+  ]
+}

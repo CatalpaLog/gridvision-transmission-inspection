@@ -1,0 +1,81 @@
+{
+  "runId": "RUN-GRIDVISION-REGION-001",
+  "modelName": "GridVision Region Detector",
+  "modelVersion": "1.0.0",
+  "modelHash": "ed532d043e46814c38370b1f395c9d244831f8b51f7301320659ebd06b8c9663",
+  "task": "object_detection",
+  "training": {
+    "images": 12,
+    "patches": 155,
+    "classDistribution": {
+      "background": 123,
+      "pollution-flashover": 21,
+      "broken": 11
+    }
+  },
+  "validation": {
+    "samples": 3,
+    "tp": 0,
+    "fp": 35,
+    "fn": 5,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "meanLatencyMs": 766.89,
+    "p95LatencyMs": 796.37,
+    "iouThreshold": 0.1,
+    "scoreThreshold": 0.7,
+    "rows": [
+      {
+        "sampleId": "dn_012",
+        "gt": 1,
+        "pred": 12,
+        "matched": 0
+      },
+      {
+        "sampleId": "dn_013",
+        "gt": 1,
+        "pred": 12,
+        "matched": 0
+      },
+      {
+        "sampleId": "dn_014",
+        "gt": 3,
+        "pred": 11,
+        "matched": 0
+      }
+    ]
+  },
+  "test": {
+    "samples": 2,
+    "tp": 0,
+    "fp": 19,
+    "fn": 5,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "meanLatencyMs": 795.85,
+    "p95LatencyMs": 798.78,
+    "iouThreshold": 0.1,
+    "scoreThreshold": 0.7,
+    "rows": [
+      {
+        "sampleId": "dn_015",
+        "gt": 4,
+        "pred": 9,
+        "matched": 0
+      },
+      {
+        "sampleId": "dn_016",
+        "gt": 1,
+        "pred": 10,
+        "matched": 0
+      }
+    ]
+  },
+  "limitations": [
+    "训练集规模较小，仅覆盖绝缘子污闪与破损区域",
+    "跨线路、不同传感器和复杂天气仍需独立验收",
+    "部署前需使用更大规模强标注数据训练深度检测模型"
+  ]
+}

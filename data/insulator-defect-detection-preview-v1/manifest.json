@@ -1,0 +1,1476 @@
+[
+  {
+    "id": "dn_000",
+    "sourceImageId": 484690,
+    "split": "train",
+    "imageUrl": "/data/insulator-defect-detection-preview-v1/images/dn_000.jpg",
+    "maskUrl": "/data/insulator-defect-detection-preview-v1/masks/dn_000_mask.png",
+    "width": 400,
+    "height": 267,
+    "sha256": "77e786873399119cd7dfd0202986650cecd2c755f6c699add068227b4872bd53",
+    "hasDefect": true,
+    "defectClasses": [
+      "pollution-flashover"
+    ],
+    "objects": [
+      {
+        "id": "dn_000-insulator-1",
+        "classId": 0,
+        "label": "insulator",
+        "bboxPct": {
+          "x": 49.6,
+          "y": 50.45,
+          "w": 8.6,
+          "h": 45.646
+        },
+        "bboxMaskPx": [
+          248,
+          168,
+          43,
+          152
+        ],
+        "areaMaskPx": 5950
+      },
+      {
+        "id": "dn_000-pollution-flashover-1",
+        "classId": 1,
+        "label": "pollution-flashover",
+        "bboxPct": {
+          "x": 51.6,
+          "y": 51.351,
+          "w": 3.2,
+          "h": 3.904
+        },
+        "bboxMaskPx": [
+          258,
+          171,
+          16,
+          13
+        ],
+        "areaMaskPx": 204
+      },
+      {
+        "id": "dn_000-pollution-flashover-2",
+        "classId": 1,
+        "label": "pollution-flashover",
+        "bboxPct": {
+          "x": 54.8,
+          "y": 56.156,
+          "w": 3.0,
+          "h": 3.604
+        },
+        "bboxMaskPx": [
+          274,
+          187,
+          15,
+          12
+        ],
+        "areaMaskPx": 176
+      },
+      {
+        "id": "dn_000-pollution-flashover-3",
+        "classId": 1,
+        "label": "pollution-flashover",
+        "bboxPct": {
+          "x": 54.0,
+          "y": 68.769,
+          "w": 2.0,
+          "h": 2.703
+        },
+        "bboxMaskPx": [
+          270,
+          229,
+          10,
+          9
+        ],
+        "areaMaskPx": 86
+      },
+      {
+        "id": "dn_000-pollution-flashover-4",
+        "classId": 1,
+        "label": "pollution-flashover",
+        "bboxPct": {
+          "x": 54.4,
+          "y": 85.285,
+          "w": 2.4,
+          "h": 3.003
+        },
+        "bboxMaskPx": [
+          272,
+          284,
+          12,
+          10
+        ],
+        "areaMaskPx": 116
+      }
+    ],
+    "sourcePage": "https://datasetninja.com/insulator-defect-detection",
+    "sourcePreviewId": 484690
+  },
+  {
+    "id": "dn_001",
+    "sourceImageId": 484691,
+    "split": "train",
+    "imageUrl": "/data/insulator-defect-detection-preview-v1/images/dn_001.jpg",
+    "maskUrl": "/data/insulator-defect-detection-preview-v1/masks/dn_001_mask.png",
+    "width": 400,
+    "height": 266,
+    "sha256": "0f96498008ff21e4b17971091007c3beb6f876b8e039cbe725237c66f06cbf40",
+    "hasDefect": true,
+    "defectClasses": [
+      "pollution-flashover"
+    ],
+    "objects": [
+      {
+        "id": "dn_001-insulator-1",
+        "classId": 0,
+        "label": "insulator",
+        "bboxPct": {
+          "x": 0.0,
+          "y": 32.229,
+          "w": 94.6,
+          "h": 31.024
+        },
+        "bboxMaskPx": [
+          0,
+          107,
+          473,
+          103
+        ],
+        "areaMaskPx": 45152
+      },
+      {
+        "id": "dn_001-pollution-flashover-1",
+        "classId": 1,
+        "label": "pollution-flashover",
+        "bboxPct": {
+          "x": 1.8,
+          "y": 37.048,
+          "w": 5.4,
+          "h": 6.627
+        },
+        "bboxMaskPx": [
+          9,
+          123,
+          27,
+          22
+        ],
+        "areaMaskPx": 590
+      },
+      {
+        "id": "dn_001-pollution-flashover-2",
+        "classId": 1,
+        "label": "pollution-flashover",
+        "bboxPct": {
+          "x": 77.2,
+          "y": 39.458,
+          "w": 3.8,
+          "h": 7.229
+        },
+        "bboxMaskPx": [
+          386,
+          131,
+          19,
+          24
+        ],
+        "areaMaskPx": 452
+      },
+      {
+        "id": "dn_001-pollution-flashover-3",
+        "classId": 1,
+        "label": "pollution-flashover",
+        "bboxPct": {
+          "x": 62.8,
+          "y": 46.386,
+          "w": 5.0,
+          "h": 8.434
+        },
+        "bboxMaskPx": [
+          314,
+          154,
+          25,
+          28
+        ],
+        "areaMaskPx": 696
+      },
+      {
+        "id": "dn_001-pollution-flashover-4",
+        "classId": 1,
+        "label": "pollution-flashover",
+        "bboxPct": {
+          "x": 73.2,
+          "y": 46.988,
+          "w": 6.2,
+          "h": 7.53
+        },
+        "bboxMaskPx": [
+          366,
+          156,
+          31,
+          25
+        ],
+        "areaMaskPx": 771
+      },
+      {
+        "id": "dn_001-pollution-flashover-5",
+        "classId": 1,
+        "label": "pollution-flashover",
+        "bboxPct": {
+          "x": 51.0,
+          "y": 50.0,
+          "w": 5.2,
+          "h": 7.53
+        },
+        "bboxMaskPx": [
+          255,
+          166,
+          26,
+          25
+        ],
+        "areaMaskPx": 646
+      },
+      {
+        "id": "dn_001-pollution-flashover-6",
+        "classId": 1,
+        "label": "pollution-flashover",
+        "bboxPct": {
+          "x": 33.0,
+          "y": 50.602,
+          "w": 4.6,
+          "h": 5.422
+        },
+        "bboxMaskPx": [
+          165,
+          168,
+          23,
+          18
+        ],
+        "areaMaskPx": 410
+      }
+    ],
+    "sourcePage": "https://datasetninja.com/insulator-defect-detection",
+    "sourcePreviewId": 484691
+  },
+  {
+    "id": "dn_002",
+    "sourceImageId": 484692,
+    "split": "train",
+    "imageUrl": "/data/insulator-defect-detection-preview-v1/images/dn_002.jpg",
+    "maskUrl": "/data/insulator-defect-detection-preview-v1/masks/dn_002_mask.png",
+    "width": 400,
+    "height": 267,
+    "sha256": "f01d53b6be17caa295c71fd2d1123f494b5a633d67b76d87d77117d236cb146a",
+    "hasDefect": true,
+    "defectClasses": [
+      "pollution-flashover"
+    ],
+    "objects": [
+      {
+        "id": "dn_002-insulator-1",
+        "classId": 0,
+        "label": "insulator",
+        "bboxPct": {
+          "x": 36.8,
+          "y": 0.0,
+          "w": 16.8,
+          "h": 100.0
+        },
+        "bboxMaskPx": [
+          184,
+          0,
+          84,
+          333
+        ],
+        "areaMaskPx": 25700
+      },
+      {
+        "id": "dn_002-pollution-flashover-1",
+        "classId": 1,
+        "label": "pollution-flashover",
+        "bboxPct": {
+          "x": 41.4,
+          "y": 1.201,
+          "w": 4.6,
+          "h": 5.706
+        },
+        "bboxMaskPx": [
+          207,
+          4,
+          23,
+          19
+        ],
+        "areaMaskPx": 433
+      },
+      {
+        "id": "dn_002-pollution-flashover-2",
+        "classId": 1,
+        "label": "pollution-flashover",
+        "bboxPct": {
+          "x": 41.4,
+          "y": 9.61,
+          "w": 4.0,
+          "h": 5.405
+        },
+        "bboxMaskPx": [
+          207,
+          32,
+          20,
+          18
+        ],
+        "areaMaskPx": 356
+      },
+      {
+        "id": "dn_002-pollution-flashover-3",
+        "classId": 1,
+        "label": "pollution-flashover",
+        "bboxPct": {
+          "x": 42.0,
+          "y": 17.417,
+          "w": 4.2,
+          "h": 6.306
+        },
+        "bboxMaskPx": [
+          210,
+          58,
+          21,
+          21
+        ],
+        "areaMaskPx": 437
+      },
+      {
+        "id": "dn_002-pollution-flashover-4",
+        "classId": 1,
+        "label": "pollution-flashover",
+        "bboxPct": {
+          "x": 44.6,
+          "y": 40.841,
+          "w": 2.8,
+          "h": 6.306
+        },
+        "bboxMaskPx": [
+          223,
+          136,
+          14,
+          21
+        ],
+        "areaMaskPx": 290
+      },
+      {
+        "id": "dn_002-pollution-flashover-5",
+        "classId": 1,
+        "label": "pollution-flashover",
+        "bboxPct": {
+          "x": 45.6,
+          "y": 47.748,
+          "w": 3.6,
+          "h": 6.006
+        },
+        "bboxMaskPx": [
+          228,
+          159,
+          18,
+          20
+        ],
+        "areaMaskPx": 356
+      },
+      {
+        "id": "dn_002-pollution-flashover-6",
+        "classId": 1,
+        "label": "pollution-flashover",
+        "bboxPct": {
+          "x": 43.4,
+          "y": 61.862,
+          "w": 5.6,
+          "h": 7.808
+        },
+        "bboxMaskPx": [
+          217,
+          206,
+          28,
+          26
+        ],
+        "areaMaskPx": 400
+      }
+    ],
+    "sourcePage": "https://datasetninja.com/insulator-defect-detection",
+    "sourcePreviewId": 484692
+  },
+  {
+    "id": "dn_003",
+    "sourceImageId": 484693,
+    "split": "train",
+    "imageUrl": "/data/insulator-defect-detection-preview-v1/images/dn_003.jpg",
+    "maskUrl": "/data/insulator-defect-detection-preview-v1/masks/dn_003_mask.png",
+    "width": 400,
+    "height": 267,
+    "sha256": "36bc240a881d4df54ba0858d0eb4e0efb6eb6df6596ef6695467b3f1bfa2bb8c",
+    "hasDefect": true,
+    "defectClasses": [
+      "broken"
+    ],
+    "objects": [
+      {
+        "id": "dn_003-insulator-1",
+        "classId": 0,
+        "label": "insulator",
+        "bboxPct": {
+          "x": 50.0,
+          "y": 5.706,
+          "w": 50.0,
+          "h": 60.661
+        },
+        "bboxMaskPx": [
+          250,
+          19,
+          250,
+          202
+        ],
+        "areaMaskPx": 48324
+      },
+      {
+        "id": "dn_003-insulator-2",
+        "classId": 0,
+        "label": "insulator",
+        "bboxPct": {
+          "x": 0.0,
+          "y": 53.754,
+          "w": 9.4,
+          "h": 28.228
+        },
+        "bboxMaskPx": [
+          0,
+          179,
+          47,
+          94
+        ],
+        "areaMaskPx": 4416
+      },
+      {
+        "id": "dn_003-broken-1",
+        "classId": 2,
+        "label": "broken",
+        "bboxPct": {
+          "x": 54.2,
+          "y": 46.547,
+          "w": 6.6,
+          "h": 19.82
+        },
+        "bboxMaskPx": [
+          271,
+          155,
+          33,
+          66
+        ],
+        "areaMaskPx": 2174
+      }
+    ],
+    "sourcePage": "https://datasetninja.com/insulator-defect-detection",
+    "sourcePreviewId": 484693
+  },
+  {
+    "id": "dn_004",
+    "sourceImageId": 484694,
+    "split": "train",
+    "imageUrl": "/data/insulator-defect-detection-preview-v1/images/dn_004.jpg",
+    "maskUrl": "/data/insulator-defect-detection-preview-v1/masks/dn_004_mask.png",
+    "width": 400,
+    "height": 266,
+    "sha256": "46497de92b6c62e8c577440bacf26f99f22914a51618c099bc11f2ed091cecc8",
+    "hasDefect": true,
+    "defectClasses": [
+      "broken"
+    ],
+    "objects": [
+      {
+        "id": "dn_004-insulator-1",
+        "classId": 0,
+        "label": "insulator",
+        "bboxPct": {
+          "x": 35.4,
+          "y": 0.0,
+          "w": 38.4,
+          "h": 61.747
+        },
+        "bboxMaskPx": [
+          177,
+          0,
+          192,
+          205
+        ],
+        "areaMaskPx": 36617
+      },
+      {
+        "id": "dn_004-broken-1",
+        "classId": 2,
+        "label": "broken",
+        "bboxPct": {
+          "x": 40.4,
+          "y": 34.337,
+          "w": 12.2,
+          "h": 13.554
+        },
+        "bboxMaskPx": [
+          202,
+          114,
+          61,
+          45
+        ],
+        "areaMaskPx": 2741
+      }
+    ],
+    "sourcePage": "https://datasetninja.com/insulator-defect-detection",
+    "sourcePreviewId": 484694
+  },
+  {
+    "id": "dn_005",
+    "sourceImageId": 484695,
+    "split": "train",
+    "imageUrl": "/data/insulator-defect-detection-preview-v1/images/dn_005.jpg",
+    "maskUrl": "/data/insulator-defect-detection-preview-v1/masks/dn_005_mask.png",
+    "width": 400,
+    "height": 266,
+    "sha256": "9b19a54dc794330a4353cb140868a218b7c161475c8d1e518086f3cf16d83add",
+    "hasDefect": true,
+    "defectClasses": [
+      "broken"
+    ],
+    "objects": [
+      {
+        "id": "dn_005-insulator-1",
+        "classId": 0,
+        "label": "insulator",
+        "bboxPct": {
+          "x": 46.6,
+          "y": 0.0,
+          "w": 16.4,
+          "h": 100.0
+        },
+        "bboxMaskPx": [
+          233,
+          0,
+          82,
+          332
+        ],
+        "areaMaskPx": 26787
+      },
+      {
+        "id": "dn_005-broken-1",
+        "classId": 2,
+        "label": "broken",
+        "bboxPct": {
+          "x": 56.8,
+          "y": 34.94,
+          "w": 4.2,
+          "h": 6.325
+        },
+        "bboxMaskPx": [
+          284,
+          116,
+          21,
+          21
+        ],
+        "areaMaskPx": 437
+      }
+    ],
+    "sourcePage": "https://datasetninja.com/insulator-defect-detection",
+    "sourcePreviewId": 484695
+  },
+  {
+    "id": "dn_006",
+    "sourceImageId": 484696,
+    "split": "train",
+    "imageUrl": "/data/insulator-defect-detection-preview-v1/images/dn_006.jpg",
+    "maskUrl": "/data/insulator-defect-detection-preview-v1/masks/dn_006_mask.png",
+    "width": 400,
+    "height": 267,
+    "sha256": "a8eef02d307ab46e68d4455ecf5be3dce7a493caed63f0df0f8f5d44d2452342",
+    "hasDefect": true,
+    "defectClasses": [
+      "broken"
+    ],
+    "objects": [
+      {
+        "id": "dn_006-insulator-1",
+        "classId": 0,
+        "label": "insulator",
+        "bboxPct": {
+          "x": 39.2,
+          "y": 18.919,
+          "w": 14.4,
+          "h": 81.081
+        },
+        "bboxMaskPx": [
+          196,
+          63,
+          72,
+          270
+        ],
+        "areaMaskPx": 17990
+      },
+      {
+        "id": "dn_006-broken-1",
+        "classId": 2,
+        "label": "broken",
+        "bboxPct": {
+          "x": 44.2,
+          "y": 19.219,
+          "w": 8.2,
+          "h": 5.105
+        },
+        "bboxMaskPx": [
+          221,
+          64,
+          41,
+          17
+        ],
+        "areaMaskPx": 693
+      },
+      {
+        "id": "dn_006-broken-2",
+        "classId": 2,
+        "label": "broken",
+        "bboxPct": {
+          "x": 39.8,
+          "y": 72.973,
+          "w": 6.6,
+          "h": 6.907
+        },
+        "bboxMaskPx": [
+          199,
+          243,
+          33,
+          23
+        ],
+        "areaMaskPx": 755
+      }
+    ],
+    "sourcePage": "https://datasetninja.com/insulator-defect-detection",
+    "sourcePreviewId": 484696
+  },
+  {
+    "id": "dn_007",
+    "sourceImageId": 484697,
+    "split": "train",
+    "imageUrl": "/data/insulator-defect-detection-preview-v1/images/dn_007.jpg",
+    "maskUrl": "/data/insulator-defect-detection-preview-v1/masks/dn_007_mask.png",
+    "width": 400,
+    "height": 266,
+    "sha256": "473c28d59aacef10a441a809becd0de92b0bfbe052d8d27cb0fdd868a4d632d5",
+    "hasDefect": true,
+    "defectClasses": [
+      "broken"
+    ],
+    "objects": [
+      {
+        "id": "dn_007-insulator-1",
+        "classId": 0,
+        "label": "insulator",
+        "bboxPct": {
+          "x": 1.6,
+          "y": 1.807,
+          "w": 78.6,
+          "h": 96.386
+        },
+        "bboxMaskPx": [
+          8,
+          6,
+          393,
+          320
+        ],
+        "areaMaskPx": 124118
+      },
+      {
+        "id": "dn_007-broken-1",
+        "classId": 2,
+        "label": "broken",
+        "bboxPct": {
+          "x": 31.8,
+          "y": 44.277,
+          "w": 5.6,
+          "h": 10.843
+        },
+        "bboxMaskPx": [
+          159,
+          147,
+          28,
+          36
+        ],
+        "areaMaskPx": 1004
+      },
+      {
+        "id": "dn_007-broken-2",
+        "classId": 2,
+        "label": "broken",
+        "bboxPct": {
+          "x": 44.4,
+          "y": 51.807,
+          "w": 4.4,
+          "h": 8.735
+        },
+        "bboxMaskPx": [
+          222,
+          172,
+          22,
+          29
+        ],
+        "areaMaskPx": 634
+      }
+    ],
+    "sourcePage": "https://datasetninja.com/insulator-defect-detection",
+    "sourcePreviewId": 484697
+  },
+  {
+    "id": "dn_008",
+    "sourceImageId": 484698,
+    "split": "train",
+    "imageUrl": "/data/insulator-defect-detection-preview-v1/images/dn_008.jpg",
+    "maskUrl": "/data/insulator-defect-detection-preview-v1/masks/dn_008_mask.png",
+    "width": 400,
+    "height": 266,
+    "sha256": "5f1cb5950f77f1b270f211109c6bef3cf083bd2843aab31e5f0364ab8301d678",
+    "hasDefect": true,
+    "defectClasses": [
+      "broken"
+    ],
+    "objects": [
+      {
+        "id": "dn_008-insulator-1",
+        "classId": 0,
+        "label": "insulator",
+        "bboxPct": {
+          "x": 38.6,
+          "y": 3.614,
+          "w": 36.4,
+          "h": 96.386
+        },
+        "bboxMaskPx": [
+          193,
+          12,
+          182,
+          320
+        ],
+        "areaMaskPx": 51898
+      },
+      {
+        "id": "dn_008-insulator-2",
+        "classId": 0,
+        "label": "insulator",
+        "bboxPct": {
+          "x": 53.4,
+          "y": 40.663,
+          "w": 9.0,
+          "h": 7.53
+        },
+        "bboxMaskPx": [
+          267,
+          135,
+          45,
+          25
+        ],
+        "areaMaskPx": 200
+      },
+      {
+        "id": "dn_008-insulator-3",
+        "classId": 0,
+        "label": "insulator",
+        "bboxPct": {
+          "x": 53.4,
+          "y": 56.928,
+          "w": 0.6,
+          "h": 9.036
+        },
+        "bboxMaskPx": [
+          267,
+          189,
+          3,
+          30
+        ],
+        "areaMaskPx": 90
+      },
+      {
+        "id": "dn_008-insulator-4",
+        "classId": 0,
+        "label": "insulator",
+        "bboxPct": {
+          "x": 53.4,
+          "y": 74.096,
+          "w": 0.6,
+          "h": 9.639
+        },
+        "bboxMaskPx": [
+          267,
+          246,
+          3,
+          32
+        ],
+        "areaMaskPx": 96
+      },
+      {
+        "id": "dn_008-broken-1",
+        "classId": 2,
+        "label": "broken",
+        "bboxPct": {
+          "x": 50.2,
+          "y": 38.554,
+          "w": 12.8,
+          "h": 10.542
+        },
+        "bboxMaskPx": [
+          251,
+          128,
+          64,
+          35
+        ],
+        "areaMaskPx": 2036
+      },
+      {
+        "id": "dn_008-broken-2",
+        "classId": 2,
+        "label": "broken",
+        "bboxPct": {
+          "x": 50.4,
+          "y": 56.024,
+          "w": 10.6,
+          "h": 10.843
+        },
+        "bboxMaskPx": [
+          252,
+          186,
+          53,
+          36
+        ],
+        "areaMaskPx": 1814
+      },
+      {
+        "id": "dn_008-broken-3",
+        "classId": 2,
+        "label": "broken",
+        "bboxPct": {
+          "x": 47.2,
+          "y": 73.193,
+          "w": 11.6,
+          "h": 11.446
+        },
+        "bboxMaskPx": [
+          236,
+          243,
+          58,
+          38
+        ],
+        "areaMaskPx": 2104
+      }
+    ],
+    "sourcePage": "https://datasetninja.com/insulator-defect-detection",
+    "sourcePreviewId": 484698
+  },
+  {
+    "id": "dn_009",
+    "sourceImageId": 484699,
+    "split": "train",
+    "imageUrl": "/data/insulator-defect-detection-preview-v1/images/dn_009.jpg",
+    "maskUrl": "/data/insulator-defect-detection-preview-v1/masks/dn_009_mask.png",
+    "width": 400,
+    "height": 266,
+    "sha256": "726a9c4ee947c1608d6a2f8550f77a0c90b334181af456e9324209410b63dc73",
+    "hasDefect": true,
+    "defectClasses": [
+      "broken"
+    ],
+    "objects": [
+      {
+        "id": "dn_009-insulator-1",
+        "classId": 0,
+        "label": "insulator",
+        "bboxPct": {
+          "x": 37.8,
+          "y": 0.0,
+          "w": 16.0,
+          "h": 100.0
+        },
+        "bboxMaskPx": [
+          189,
+          0,
+          80,
+          332
+        ],
+        "areaMaskPx": 26102
+      },
+      {
+        "id": "dn_009-broken-1",
+        "classId": 2,
+        "label": "broken",
+        "bboxPct": {
+          "x": 39.2,
+          "y": 59.036,
+          "w": 4.0,
+          "h": 6.928
+        },
+        "bboxMaskPx": [
+          196,
+          196,
+          20,
+          23
+        ],
+        "areaMaskPx": 456
+      }
+    ],
+    "sourcePage": "https://datasetninja.com/insulator-defect-detection",
+    "sourcePreviewId": 484699
+  },
+  {
+    "id": "dn_010",
+    "sourceImageId": 484700,
+    "split": "train",
+    "imageUrl": "/data/insulator-defect-detection-preview-v1/images/dn_010.jpg",
+    "maskUrl": "/data/insulator-defect-detection-preview-v1/masks/dn_010_mask.png",
+    "width": 400,
+    "height": 268,
+    "sha256": "46b9abb5aa95a112607d8cc8d101bae3249c77093915b7cf4b1fe1c507074bfb",
+    "hasDefect": true,
+    "defectClasses": [
+      "pollution-flashover"
+    ],
+    "objects": [
+      {
+        "id": "dn_010-insulator-1",
+        "classId": 0,
+        "label": "insulator",
+        "bboxPct": {
+          "x": 44.8,
+          "y": 27.246,
+          "w": 11.4,
+          "h": 72.754
+        },
+        "bboxMaskPx": [
+          224,
+          91,
+          57,
+          243
+        ],
+        "areaMaskPx": 12473
+      },
+      {
+        "id": "dn_010-pollution-flashover-1",
+        "classId": 1,
+        "label": "pollution-flashover",
+        "bboxPct": {
+          "x": 44.6,
+          "y": 29.341,
+          "w": 5.2,
+          "h": 5.689
+        },
+        "bboxMaskPx": [
+          223,
+          98,
+          26,
+          19
+        ],
+        "areaMaskPx": 477
+      },
+      {
+        "id": "dn_010-pollution-flashover-2",
+        "classId": 1,
+        "label": "pollution-flashover",
+        "bboxPct": {
+          "x": 52.4,
+          "y": 44.91,
+          "w": 3.4,
+          "h": 3.892
+        },
+        "bboxMaskPx": [
+          262,
+          150,
+          17,
+          13
+        ],
+        "areaMaskPx": 217
+      },
+      {
+        "id": "dn_010-pollution-flashover-3",
+        "classId": 1,
+        "label": "pollution-flashover",
+        "bboxPct": {
+          "x": 48.8,
+          "y": 62.275,
+          "w": 3.0,
+          "h": 5.09
+        },
+        "bboxMaskPx": [
+          244,
+          208,
+          15,
+          17
+        ],
+        "areaMaskPx": 251
+      },
+      {
+        "id": "dn_010-pollution-flashover-4",
+        "classId": 1,
+        "label": "pollution-flashover",
+        "bboxPct": {
+          "x": 51.8,
+          "y": 75.449,
+          "w": 3.8,
+          "h": 3.293
+        },
+        "bboxMaskPx": [
+          259,
+          252,
+          19,
+          11
+        ],
+        "areaMaskPx": 205
+      },
+      {
+        "id": "dn_010-pollution-flashover-5",
+        "classId": 1,
+        "label": "pollution-flashover",
+        "bboxPct": {
+          "x": 51.0,
+          "y": 84.731,
+          "w": 3.6,
+          "h": 3.892
+        },
+        "bboxMaskPx": [
+          255,
+          283,
+          18,
+          13
+        ],
+        "areaMaskPx": 230
+      }
+    ],
+    "sourcePage": "https://datasetninja.com/insulator-defect-detection",
+    "sourcePreviewId": 484700
+  },
+  {
+    "id": "dn_011",
+    "sourceImageId": 484701,
+    "split": "train",
+    "imageUrl": "/data/insulator-defect-detection-preview-v1/images/dn_011.jpg",
+    "maskUrl": "/data/insulator-defect-detection-preview-v1/masks/dn_011_mask.png",
+    "width": 400,
+    "height": 267,
+    "sha256": "7660428b12006e0067abe7d446bf41e23e63ef31358d306c906775ba9fcf028a",
+    "hasDefect": false,
+    "defectClasses": [],
+    "objects": [
+      {
+        "id": "dn_011-insulator-1",
+        "classId": 0,
+        "label": "insulator",
+        "bboxPct": {
+          "x": 46.0,
+          "y": 45.345,
+          "w": 12.4,
+          "h": 53.453
+        },
+        "bboxMaskPx": [
+          230,
+          151,
+          62,
+          178
+        ],
+        "areaMaskPx": 11032
+      }
+    ],
+    "sourcePage": "https://datasetninja.com/insulator-defect-detection",
+    "sourcePreviewId": 484701
+  },
+  {
+    "id": "dn_012",
+    "sourceImageId": 484702,
+    "split": "val",
+    "imageUrl": "/data/insulator-defect-detection-preview-v1/images/dn_012.jpg",
+    "maskUrl": "/data/insulator-defect-detection-preview-v1/masks/dn_012_mask.png",
+    "width": 400,
+    "height": 267,
+    "sha256": "27c35069a73d96ea7264a2bb0ddf91c1b0795cc7bc15fc8092e1d3005cd47dd5",
+    "hasDefect": true,
+    "defectClasses": [
+      "pollution-flashover"
+    ],
+    "objects": [
+      {
+        "id": "dn_012-insulator-1",
+        "classId": 0,
+        "label": "insulator",
+        "bboxPct": {
+          "x": 63.8,
+          "y": 0.0,
+          "w": 14.4,
+          "h": 37.838
+        },
+        "bboxMaskPx": [
+          319,
+          0,
+          72,
+          126
+        ],
+        "areaMaskPx": 8474
+      },
+      {
+        "id": "dn_012-pollution-flashover-1",
+        "classId": 1,
+        "label": "pollution-flashover",
+        "bboxPct": {
+          "x": 65.6,
+          "y": 26.727,
+          "w": 5.0,
+          "h": 7.207
+        },
+        "bboxMaskPx": [
+          328,
+          89,
+          25,
+          24
+        ],
+        "areaMaskPx": 596
+      }
+    ],
+    "sourcePage": "https://datasetninja.com/insulator-defect-detection",
+    "sourcePreviewId": 484702
+  },
+  {
+    "id": "dn_013",
+    "sourceImageId": 484703,
+    "split": "val",
+    "imageUrl": "/data/insulator-defect-detection-preview-v1/images/dn_013.jpg",
+    "maskUrl": "/data/insulator-defect-detection-preview-v1/masks/dn_013_mask.png",
+    "width": 400,
+    "height": 266,
+    "sha256": "b317b24ab4e95201b6795041bafc562a788e15d2b5bc93bf88d34834d0323beb",
+    "hasDefect": true,
+    "defectClasses": [
+      "broken"
+    ],
+    "objects": [
+      {
+        "id": "dn_013-insulator-1",
+        "classId": 0,
+        "label": "insulator",
+        "bboxPct": {
+          "x": 37.2,
+          "y": 2.108,
+          "w": 17.8,
+          "h": 95.482
+        },
+        "bboxMaskPx": [
+          186,
+          7,
+          89,
+          317
+        ],
+        "areaMaskPx": 26997
+      },
+      {
+        "id": "dn_013-broken-1",
+        "classId": 2,
+        "label": "broken",
+        "bboxPct": {
+          "x": 38.8,
+          "y": 41.265,
+          "w": 12.8,
+          "h": 5.723
+        },
+        "bboxMaskPx": [
+          194,
+          137,
+          64,
+          19
+        ],
+        "areaMaskPx": 1212
+      }
+    ],
+    "sourcePage": "https://datasetninja.com/insulator-defect-detection",
+    "sourcePreviewId": 484703
+  },
+  {
+    "id": "dn_014",
+    "sourceImageId": 484704,
+    "split": "val",
+    "imageUrl": "/data/insulator-defect-detection-preview-v1/images/dn_014.jpg",
+    "maskUrl": "/data/insulator-defect-detection-preview-v1/masks/dn_014_mask.png",
+    "width": 400,
+    "height": 267,
+    "sha256": "1db935ef4fb3953ca0e3702fdcd66b3da727b91a13b16791145e84720bcbd070",
+    "hasDefect": true,
+    "defectClasses": [
+      "pollution-flashover"
+    ],
+    "objects": [
+      {
+        "id": "dn_014-insulator-1",
+        "classId": 0,
+        "label": "insulator",
+        "bboxPct": {
+          "x": 46.4,
+          "y": 33.634,
+          "w": 28.6,
+          "h": 66.366
+        },
+        "bboxMaskPx": [
+          232,
+          112,
+          143,
+          221
+        ],
+        "areaMaskPx": 28559
+      },
+      {
+        "id": "dn_014-insulator-2",
+        "classId": 0,
+        "label": "insulator",
+        "bboxPct": {
+          "x": 46.8,
+          "y": 38.438,
+          "w": 0.2,
+          "h": 10.511
+        },
+        "bboxMaskPx": [
+          234,
+          128,
+          1,
+          35
+        ],
+        "areaMaskPx": 35
+      },
+      {
+        "id": "dn_014-pollution-flashover-1",
+        "classId": 1,
+        "label": "pollution-flashover",
+        "bboxPct": {
+          "x": 46.2,
+          "y": 37.538,
+          "w": 10.6,
+          "h": 12.312
+        },
+        "bboxMaskPx": [
+          231,
+          125,
+          53,
+          41
+        ],
+        "areaMaskPx": 2134
+      },
+      {
+        "id": "dn_014-pollution-flashover-2",
+        "classId": 1,
+        "label": "pollution-flashover",
+        "bboxPct": {
+          "x": 56.2,
+          "y": 77.177,
+          "w": 4.4,
+          "h": 6.907
+        },
+        "bboxMaskPx": [
+          281,
+          257,
+          22,
+          23
+        ],
+        "areaMaskPx": 502
+      },
+      {
+        "id": "dn_014-pollution-flashover-3",
+        "classId": 1,
+        "label": "pollution-flashover",
+        "bboxPct": {
+          "x": 65.4,
+          "y": 93.093,
+          "w": 3.6,
+          "h": 6.907
+        },
+        "bboxMaskPx": [
+          327,
+          310,
+          18,
+          23
+        ],
+        "areaMaskPx": 410
+      }
+    ],
+    "sourcePage": "https://datasetninja.com/insulator-defect-detection",
+    "sourcePreviewId": 484704
+  },
+  {
+    "id": "dn_015",
+    "sourceImageId": 484705,
+    "split": "test",
+    "imageUrl": "/data/insulator-defect-detection-preview-v1/images/dn_015.jpg",
+    "maskUrl": "/data/insulator-defect-detection-preview-v1/masks/dn_015_mask.png",
+    "width": 400,
+    "height": 267,
+    "sha256": "dcaecdc48b3c6f924723c23c35c570676625c9816097e18f58277b7f5b71d5c4",
+    "hasDefect": true,
+    "defectClasses": [
+      "pollution-flashover"
+    ],
+    "objects": [
+      {
+        "id": "dn_015-insulator-1",
+        "classId": 0,
+        "label": "insulator",
+        "bboxPct": {
+          "x": 40.4,
+          "y": 0.0,
+          "w": 11.6,
+          "h": 96.697
+        },
+        "bboxMaskPx": [
+          202,
+          0,
+          58,
+          322
+        ],
+        "areaMaskPx": 17795
+      },
+      {
+        "id": "dn_015-pollution-flashover-1",
+        "classId": 1,
+        "label": "pollution-flashover",
+        "bboxPct": {
+          "x": 45.4,
+          "y": 11.712,
+          "w": 2.2,
+          "h": 4.805
+        },
+        "bboxMaskPx": [
+          227,
+          39,
+          11,
+          16
+        ],
+        "areaMaskPx": 172
+      },
+      {
+        "id": "dn_015-pollution-flashover-2",
+        "classId": 1,
+        "label": "pollution-flashover",
+        "bboxPct": {
+          "x": 45.2,
+          "y": 24.925,
+          "w": 2.6,
+          "h": 6.006
+        },
+        "bboxMaskPx": [
+          226,
+          83,
+          13,
+          20
+        ],
+        "areaMaskPx": 256
+      },
+      {
+        "id": "dn_015-pollution-flashover-3",
+        "classId": 1,
+        "label": "pollution-flashover",
+        "bboxPct": {
+          "x": 47.8,
+          "y": 42.042,
+          "w": 3.0,
+          "h": 3.303
+        },
+        "bboxMaskPx": [
+          239,
+          140,
+          15,
+          11
+        ],
+        "areaMaskPx": 161
+      },
+      {
+        "id": "dn_015-pollution-flashover-4",
+        "classId": 1,
+        "label": "pollution-flashover",
+        "bboxPct": {
+          "x": 43.6,
+          "y": 68.168,
+          "w": 2.8,
+          "h": 6.306
+        },
+        "bboxMaskPx": [
+          218,
+          227,
+          14,
+          21
+        ],
+        "areaMaskPx": 290
+      }
+    ],
+    "sourcePage": "https://datasetninja.com/insulator-defect-detection",
+    "sourcePreviewId": 484705
+  },
+  {
+    "id": "dn_016",
+    "sourceImageId": 484706,
+    "split": "test",
+    "imageUrl": "/data/insulator-defect-detection-preview-v1/images/dn_016.jpg",
+    "maskUrl": "/data/insulator-defect-detection-preview-v1/masks/dn_016_mask.png",
+    "width": 400,
+    "height": 267,
+    "sha256": "2f6fd3e1e788960d45db602f51e78902616c6895927427db2df5c406927e4bb4",
+    "hasDefect": true,
+    "defectClasses": [
+      "broken"
+    ],
+    "objects": [
+      {
+        "id": "dn_016-insulator-1",
+        "classId": 0,
+        "label": "insulator",
+        "bboxPct": {
+          "x": 71.0,
+          "y": 0.0,
+          "w": 20.4,
+          "h": 41.141
+        },
+        "bboxMaskPx": [
+          355,
+          0,
+          102,
+          137
+        ],
+        "areaMaskPx": 13972
+      },
+      {
+        "id": "dn_016-insulator-2",
+        "classId": 0,
+        "label": "insulator",
+        "bboxPct": {
+          "x": 0.0,
+          "y": 20.42,
+          "w": 66.0,
+          "h": 43.544
+        },
+        "bboxMaskPx": [
+          0,
+          68,
+          330,
+          145
+        ],
+        "areaMaskPx": 47306
+      },
+      {
+        "id": "dn_016-broken-1",
+        "classId": 2,
+        "label": "broken",
+        "bboxPct": {
+          "x": 48.0,
+          "y": 53.453,
+          "w": 5.2,
+          "h": 6.306
+        },
+        "bboxMaskPx": [
+          240,
+          178,
+          26,
+          21
+        ],
+        "areaMaskPx": 542
+      }
+    ],
+    "sourcePage": "https://datasetninja.com/insulator-defect-detection",
+    "sourcePreviewId": 484706
+  }
+]

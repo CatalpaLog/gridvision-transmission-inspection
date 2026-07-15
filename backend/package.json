@@ -1,0 +1,11 @@
+{
+  "name": "transmission-inspection-api",
+  "version": "4.2.2",
+  "private": true,
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "check": "node --check server.js && node --check lifecycle.js && node --check material-library.js"
+  },
+  "dependencies": {}
+}

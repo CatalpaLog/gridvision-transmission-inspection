@@ -1,0 +1,39 @@
+{
+  "datasetId": "DS-IDID-PREVIEW",
+  "version": "v1.0.0-public-preview",
+  "generatedAt": "2026-07-14",
+  "images": 17,
+  "annotatedImages": 17,
+  "reviewedInPlatform": 0,
+  "imagesWithDefect": 16,
+  "normalImages": 1,
+  "objects": 65,
+  "classObjectCounts": {
+    "insulator": 23,
+    "pollution-flashover": 29,
+    "broken": 13
+  },
+  "classImageCounts": {
+    "insulator": 17,
+    "pollution-flashover": 7,
+    "broken": 9
+  },
+  "splits": {
+    "train": 12,
+    "val": 3,
+    "test": 2
+  },
+  "integrity": {
+    "missingImages": 0,
+    "missingMasks": 0,
+    "invalidBoxes": 0,
+    "duplicateSha256": 0
+  },
+  "license": "CC BY 4.0",
+  "source": "Insulator-Defect Detection (Dataset Ninja / original Figshare source)",
+  "limitations": [
+    "内置的是网页预览子集，不是1600张原始高分辨率全集",
+    "预览图片经过缩放压缩，仅用于产品数据链路和基线回归",
+    "上线验收仍需客户现场、设备型号和气象条件覆盖数据"
+  ]
+}

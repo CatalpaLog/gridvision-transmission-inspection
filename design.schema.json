@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "输电巡检智能运营平台产品配置",
+  "type": "object",
+  "properties": {
+    "workflow": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "default": [
+        "任务创建",
+        "航线规划",
+        "素材入库",
+        "智能复核",
+        "报告门禁",
+        "工单派发",
+        "现场处理",
+        "审计归档"
+      ]
+    },
+    "decisionLayers": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "default": [
+        "模型原始输出",
+        "规则与资产风险",
+        "人工最终结论"
+      ]
+    },
+    "modelGate": {
+      "type": "object",
+      "properties": {
+        "criticalRecall": {
+          "type": "number"
+        },
+        "overallRecall": {
+          "type": "number"
+        },
+        "p95LatencyMs": {
+          "type": "number"
+        },
+        "fieldValidation": {
+          "type": "boolean"
+        }
+      }
+    }
+  },
+  "required": [
+    "workflow",
+    "decisionLayers"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "model": "mlops/artifacts/yolo-detector/gridvision-yolo11n-v2/weights/best.pt",
+  "data": "data/insulator-defect-detection-preview-v1/dataset.yaml",
+  "split": "test",
+  "precision": 0.0,
+  "recall": 0.0,
+  "map50": 0.0,
+  "map50_95": 0.0
+}

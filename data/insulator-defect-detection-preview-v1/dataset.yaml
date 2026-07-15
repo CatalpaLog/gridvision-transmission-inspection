@@ -1,0 +1,8 @@
+path: data/insulator-defect-detection-preview-v1
+train: yolo/train/images
+val: yolo/val/images
+test: yolo/test/images
+names:
+  0: insulator
+  1: pollution-flashover
+  2: broken

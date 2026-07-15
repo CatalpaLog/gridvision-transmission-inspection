@@ -1,0 +1,12 @@
+data:
+  path: data/power-inspection-v0.3.0
+  version_hash: c4fc908a0a8bdc2e
+train:
+  model: yolo11n.pt
+  epochs: 40
+  imgsz: 640
+  batch: 16
+acceptance:
+  critical_recall: 0.95
+  general_recall: 0.90
+  p95_latency_ms: 300

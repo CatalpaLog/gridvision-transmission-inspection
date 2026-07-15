@@ -1,0 +1,98 @@
+{
+  "routes": {
+    "overview": {
+      "loaded": true,
+      "replacementChar": false
+    },
+    "tasks": {
+      "loaded": true,
+      "replacementChar": false
+    },
+    "route": {
+      "loaded": true,
+      "replacementChar": false
+    },
+    "material": {
+      "loaded": true,
+      "replacementChar": false
+    },
+    "review": {
+      "loaded": true,
+      "replacementChar": false
+    },
+    "aicenter": {
+      "loaded": true,
+      "replacementChar": false
+    },
+    "report": {
+      "loaded": true,
+      "replacementChar": false
+    },
+    "mobile": {
+      "loaded": true,
+      "replacementChar": false
+    },
+    "rules": {
+      "loaded": true,
+      "replacementChar": false
+    },
+    "governance": {
+      "loaded": true,
+      "replacementChar": false
+    },
+    "knowledge": {
+      "loaded": true,
+      "replacementChar": false
+    },
+    "assets": {
+      "loaded": true,
+      "replacementChar": false
+    },
+    "alerts": {
+      "loaded": true,
+      "replacementChar": false
+    },
+    "audit": {
+      "loaded": true,
+      "replacementChar": false
+    },
+    "cockpit": {
+      "loaded": true,
+      "replacementChar": false
+    },
+    "reports": {
+      "loaded": true,
+      "replacementChar": false
+    },
+    "console": {
+      "loaded": true,
+      "replacementChar": false
+    },
+    "edge": {
+      "loaded": true,
+      "replacementChar": false
+    },
+    "fallback": {
+      "loaded": true,
+      "replacementChar": false
+    }
+  },
+  "pageErrors": [],
+  "consoleErrors": [],
+  "httpErrors": [],
+  "assertions": {
+    "aicenterLoaded": true,
+    "yoloRunVisible": true,
+    "trainingChartVisible": true,
+    "badCaseImages": 11,
+    "blockedVisible": true,
+    "reviewRoute": true,
+    "currentMaterialPreserved": true,
+    "inferenceGenerated": true,
+    "encodingClean": true,
+    "nightModePreservesMaterial": true,
+    "nightModeVisible": true,
+    "structuredIssueFields": true
+  },
+  "replacementCharacters": 0
+}

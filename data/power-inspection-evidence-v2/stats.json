@@ -1,0 +1,87 @@
+{
+  "datasetId": "PI-EVIDENCE-V2",
+  "version": "v2.0.0-public-evidence",
+  "generatedAt": "2026-07-14",
+  "rawIndependentImages": 97,
+  "derivedScenarioImages": 36,
+  "totalBrowsableSamples": 133,
+  "boxLabeledImages": 17,
+  "weakImageLabeled": 47,
+  "pendingReview": 33,
+  "normalSamplesKnown": 10,
+  "riskSamplesKnown": 54,
+  "sourceCount": 8,
+  "duplicateSha256": 0,
+  "sourceStats": {
+    "idid_strong": {
+      "rawImages": 17,
+      "strongBox": 17,
+      "weakImage": 0,
+      "unreviewed": 0,
+      "normalWeakOrStrong": 1,
+      "riskWeakOrStrong": 16
+    },
+    "roboflow_idid": {
+      "rawImages": 12,
+      "strongBox": 0,
+      "weakImage": 0,
+      "unreviewed": 12,
+      "normalWeakOrStrong": 0,
+      "riskWeakOrStrong": 0
+    },
+    "roboflow_gz": {
+      "rawImages": 12,
+      "strongBox": 0,
+      "weakImage": 12,
+      "unreviewed": 0,
+      "normalWeakOrStrong": 5,
+      "riskWeakOrStrong": 7
+    },
+    "epri": {
+      "rawImages": 11,
+      "strongBox": 0,
+      "weakImage": 11,
+      "unreviewed": 0,
+      "normalWeakOrStrong": 0,
+      "riskWeakOrStrong": 11
+    },
+    "broken": {
+      "rawImages": 12,
+      "strongBox": 0,
+      "weakImage": 12,
+      "unreviewed": 0,
+      "normalWeakOrStrong": 0,
+      "riskWeakOrStrong": 12
+    },
+    "faults": {
+      "rawImages": 12,
+      "strongBox": 0,
+      "weakImage": 0,
+      "unreviewed": 12,
+      "normalWeakOrStrong": 0,
+      "riskWeakOrStrong": 0
+    },
+    "powerline": {
+      "rawImages": 12,
+      "strongBox": 0,
+      "weakImage": 12,
+      "unreviewed": 0,
+      "normalWeakOrStrong": 4,
+      "riskWeakOrStrong": 8
+    },
+    "mpid": {
+      "rawImages": 9,
+      "strongBox": 0,
+      "weakImage": 0,
+      "unreviewed": 9,
+      "normalWeakOrStrong": 0,
+      "riskWeakOrStrong": 0
+    }
+  },
+  "limitations": [
+    "仅17张样本具备强框标注",
+    "跨来源缩略样本为弱标签或待复核，不能与强标注指标混算",
+    "派生场景图不计作独立原始采集图片",
+    "公开数据不能替代客户现场验收集"
+  ]
+}

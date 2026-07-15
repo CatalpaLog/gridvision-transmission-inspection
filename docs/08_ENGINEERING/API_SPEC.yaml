@@ -1,0 +1,508 @@
+openapi: 3.0.3
+info:
+  title: 输电巡检智能运营平台 API
+  version: 4.2.2
+  description: |
+    面向素材、推理、人工复核、报告工单和AI生命周期的统一接口。
+    模型原始输出、规则风险和人工结论独立管理；关键门禁由服务端裁决。
+    除健康检查和登录外，所有接口要求服务端会话；写请求同时要求CSRF令牌。
+servers:
+  - url: http://localhost:3001
+
+security:
+  - sessionCookie: []
+
+tags:
+  - {name: Authentication, description: 身份、会话和密码}
+  - {name: Health, description: 运行状态}
+  - {name: Materials, description: 素材与文件}
+  - {name: Inference, description: 模型推理与人工复核}
+  - {name: Delivery, description: 报告和工单}
+  - {name: Lifecycle, description: 数据、训练、模型和Bad Case}
+
+paths:
+  /api/auth/demo-accounts:
+    get:
+      tags: [Authentication]
+      summary: 获取公开体验账号、角色和统一密码
+      responses:
+        '200': {description: 固定体验账号列表}
+  /api/health:
+    get:
+      security: []
+      tags: [Health]
+      summary: 服务健康检查
+      responses:
+        '200':
+          description: 正常
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Health'}
+
+  /api/auth/login:
+    post:
+      security: []
+      tags: [Authentication]
+      summary: 登录并创建服务端会话
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [username, password]
+              properties:
+                username: {type: string, maxLength: 80}
+                password: {type: string, format: password}
+      responses:
+        '200':
+          description: 登录成功，返回用户权限与CSRF令牌并设置HttpOnly Cookie
+        '401': {description: 用户名或密码错误}
+        '429': {description: 请求过于频繁或账号临时锁定}
+
+  /api/auth/me:
+    get:
+      tags: [Authentication]
+      summary: 查询当前会话与角色权限
+      responses:
+        '200': {description: 当前用户、页面、权限和数据范围}
+        '401': {description: 会话不存在或已过期}
+
+  /api/auth/logout:
+    post:
+      tags: [Authentication]
+      summary: 注销当前会话
+      parameters:
+        - {$ref: '#/components/parameters/CsrfToken'}
+      responses:
+        '200': {description: 已注销}
+
+  /api/auth/change-password:
+    post:
+      tags: [Authentication]
+      summary: 修改当前账号密码并注销全部现有会话
+      parameters:
+        - {$ref: '#/components/parameters/CsrfToken'}
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [currentPassword, newPassword]
+              properties:
+                currentPassword: {type: string, format: password}
+                newPassword: {type: string, format: password, minLength: 12}
+      responses:
+        '200': {description: 密码已修改}
+        '400': {description: 当前密码错误或新密码不满足复杂度}
+
+  /api/materials:
+    get:
+      tags: [Materials]
+      summary: 查询素材工作区
+      parameters:
+        - {in: query, name: keyword, schema: {type: string}}
+        - {in: query, name: sourceType, schema: {type: string}}
+        - {in: query, name: risk, schema: {type: string, enum: [RISK, NORMAL]}}
+        - {in: query, name: limit, schema: {type: integer, default: 100}}
+      responses:
+        '200':
+          description: 素材列表
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  ok: {type: boolean}
+                  total: {type: integer}
+                  storageMode: {type: string}
+                  databaseFile: {type: string}
+                  materials:
+                    type: array
+                    items: {$ref: '#/components/schemas/Material'}
+
+  /api/materials/{materialId}:
+    get:
+      tags: [Materials]
+      summary: 查询单条素材
+      parameters:
+        - {$ref: '#/components/parameters/MaterialId'}
+      responses:
+        '200': {description: 素材详情}
+        '404': {description: 素材不存在}
+
+  /api/materials/by-sample/{sampleId}:
+    get:
+      tags: [Materials]
+      summary: 按数据样本ID查询素材
+      parameters:
+        - in: path
+          name: sampleId
+          required: true
+          schema: {type: string}
+      responses:
+        '200': {description: 素材详情}
+        '404': {description: 未映射素材}
+
+  /api/materials/upload-file:
+    post:
+      tags: [Materials]
+      summary: 上传并持久化素材
+      requestBody:
+        required: true
+        content:
+          multipart/form-data:
+            schema:
+              type: object
+              required: [file, modality]
+              properties:
+                file: {type: string, format: binary}
+                modality: {type: string, enum: [可见光, 红外热成像, 紫外放电, 低照度]}
+                taskId: {type: string}
+                waypointId: {type: string}
+      responses:
+        '200':
+          description: 上传成功
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  ok: {type: boolean}
+                  material: {$ref: '#/components/schemas/Material'}
+        '400': {description: 文件或字段不合法}
+
+  /api/ai/infer:
+    post:
+      tags: [Inference]
+      summary: 对素材或ROI执行推理
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                materialId: {type: string}
+                datasetSampleId: {type: string}
+                roi: {$ref: '#/components/schemas/Box'}
+              anyOf:
+                - required: [materialId]
+                - required: [datasetSampleId]
+      responses:
+        '200':
+          description: 模型原始输出
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  ok: {type: boolean}
+                  inference: {$ref: '#/components/schemas/Inference'}
+        '400': {description: 输入素材不可用}
+        '500': {description: 推理执行失败}
+
+  /api/review/decision:
+    post:
+      tags: [Inference]
+      summary: 提交人工问题与最终决策
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [decision, level, reason, annotations]
+              properties:
+                decision: {type: string, enum: [CONFIRM_DEFECT, REJECT, RETAKE]}
+                level: {type: string, enum: [一般, 严重, 危急]}
+                reason: {type: string}
+                annotations:
+                  type: array
+                  minItems: 1
+                  items: {$ref: '#/components/schemas/IssueAnnotation'}
+      responses:
+        '200': {description: 提交成功}
+        '400': {description: 问题类型、部位或原因不完整}
+        '403': {description: 角色无权执行该等级操作}
+
+  /api/report/quality-gate:
+    post:
+      tags: [Delivery]
+      summary: 执行报告质量门禁
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                fix: {type: boolean}
+                reason: {type: string}
+      responses:
+        '200': {description: 门禁通过}
+        '409': {description: 门禁未通过，返回失败项}
+
+  /api/report/publish:
+    post:
+      tags: [Delivery]
+      summary: 发布报告新版本
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [reason]
+              properties:
+                reason: {type: string}
+      responses:
+        '200': {description: 已发布}
+        '409': {description: 报告门禁未通过}
+
+  /api/workorders:
+    post:
+      tags: [Delivery]
+      summary: 根据正式问题派发工单
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [taskId, reason]
+              properties:
+                taskId: {type: string}
+                issueId: {type: string}
+                reportId: {type: string}
+                reason: {type: string}
+      responses:
+        '200': {description: 工单已派发}
+        '400': {description: 缺少正式问题或责任信息}
+
+  /api/lifecycle/overview:
+    get:
+      tags: [Lifecycle]
+      summary: 查询AI生命周期摘要
+      responses:
+        '200': {description: 数据、标注、训练、Run、模型和Bad Case数量}
+
+  /api/lifecycle/evidence:
+    get:
+      tags: [Lifecycle]
+      summary: 查询数据证据、质量和基线评测
+      responses:
+        '200': {description: 数据统计、样本、来源、泄漏检查和模型报告}
+
+  /api/lifecycle/datasets:
+    get:
+      tags: [Lifecycle]
+      summary: 查询数据版本
+      responses:
+        '200': {description: 数据版本列表}
+    post:
+      tags: [Lifecycle]
+      summary: 冻结新数据版本
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [version, reason]
+              properties:
+                version: {type: string}
+                reason: {type: string}
+                images: {type: integer}
+                annotationSpecVersion: {type: string}
+      responses:
+        '200': {description: 数据版本已冻结}
+        '400': {description: 版本或原因缺失}
+
+  /api/lifecycle/annotations:
+    get:
+      tags: [Lifecycle]
+      summary: 查询标注审核任务
+      responses:
+        '200': {description: 任务列表}
+    post:
+      tags: [Lifecycle]
+      summary: 创建标注任务
+      responses:
+        '200': {description: 创建成功}
+        '400': {description: 来源与目的缺失}
+
+  /api/lifecycle/training:
+    get:
+      tags: [Lifecycle]
+      summary: 查询训练任务与曲线
+      responses:
+        '200': {description: 训练任务列表}
+    post:
+      tags: [Lifecycle]
+      summary: 请求训练任务
+      responses:
+        '409': {description: 训练必须通过受控Pipeline执行}
+
+  /api/lifecycle/experiments:
+    get:
+      tags: [Lifecycle]
+      summary: 查询实验Run
+      responses:
+        '200': {description: 参数、指标、代码和模型血缘}
+
+  /api/lifecycle/bad-cases:
+    get:
+      tags: [Lifecycle]
+      summary: 查询困难样本
+      responses:
+        '200': {description: FN、FP和标签问题}
+
+  /api/lifecycle/models:
+    get:
+      tags: [Lifecycle]
+      summary: 查询模型注册表
+      responses:
+        '200': {description: 模型版本和阶段}
+
+  /api/lifecycle/models/{modelId}/acceptance:
+    post:
+      tags: [Lifecycle]
+      summary: 执行模型准入检查
+      parameters:
+        - {$ref: '#/components/parameters/ModelId'}
+      responses:
+        '200': {description: 准入通过}
+        '409':
+          description: 准入阻断
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  ok: {type: boolean, example: false}
+                  acceptance: {$ref: '#/components/schemas/Acceptance'}
+
+  /api/lifecycle/integrations:
+    get:
+      tags: [Lifecycle]
+      summary: 查询专业能力连接器
+      responses:
+        '200': {description: 连接器角色、状态和能力}
+
+components:
+  securitySchemes:
+    sessionCookie:
+      type: apiKey
+      in: cookie
+      name: transmission_session
+      description: 登录接口设置的HttpOnly服务端会话Cookie。
+
+  parameters:
+    CsrfToken:
+      in: header
+      name: X-CSRF-Token
+      required: true
+      schema: {type: string}
+      description: 登录响应返回并与当前服务端会话绑定的CSRF令牌。
+    MaterialId:
+      in: path
+      name: materialId
+      required: true
+      schema: {type: string}
+    ModelId:
+      in: path
+      name: modelId
+      required: true
+      schema: {type: string}
+
+  schemas:
+    Health:
+      type: object
+      required: [ok, system, version]
+      properties:
+        ok: {type: boolean}
+        system: {type: string}
+        version: {type: string}
+        mode: {type: string}
+        model: {type: string}
+        latencyMs: {type: number}
+
+    Material:
+      type: object
+      properties:
+        id: {type: string}
+        name: {type: string}
+        modality: {type: string}
+        imageUrl: {type: string}
+        sha256: {type: string}
+        taskId: {type: string}
+        waypointId: {type: string}
+        datasetSampleId: {type: string}
+        sourceType: {type: string}
+        split: {type: string}
+        labelStrength: {type: string}
+        qcStatus: {type: string}
+        reviewStatus: {type: string}
+
+    Box:
+      type: object
+      required: [x, y, w, h]
+      properties:
+        x: {type: number}
+        y: {type: number}
+        w: {type: number}
+        h: {type: number}
+        label: {type: string}
+        confidence: {type: number}
+
+    Inference:
+      type: object
+      properties:
+        id: {type: string}
+        prediction: {type: string}
+        confidence: {type: number}
+        suggestedLevel: {type: string}
+        model: {type: string}
+        modelVersion: {type: string}
+        modelStage: {type: string}
+        latencyMs: {type: number}
+        input:
+          type: object
+          properties:
+            sha256: {type: string}
+            width: {type: integer}
+            height: {type: integer}
+        boxes:
+          type: array
+          items: {$ref: '#/components/schemas/Box'}
+        limitations:
+          type: array
+          items: {type: string}
+
+    IssueAnnotation:
+      type: object
+      required: [id, issueType, location, reason]
+      properties:
+        id: {type: string}
+        issueType: {type: string}
+        issueName: {type: string}
+        location: {type: string}
+        reason: {type: string}
+        action: {type: string}
+        box: {$ref: '#/components/schemas/Box'}
+
+    Acceptance:
+      type: object
+      properties:
+        modelId: {type: string}
+        pass: {type: boolean}
+        decision: {type: string, enum: [ACCEPTED, BLOCKED]}
+        summary: {type: string}
+        checks:
+          type: array
+          items:
+            type: object
+            properties:
+              key: {type: string}
+              name: {type: string}
+              pass: {type: boolean}
+              actual: {}
+              threshold: {}

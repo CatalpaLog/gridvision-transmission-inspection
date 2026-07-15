@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8fafc"/><stop offset="1" stop-color="#ecfdf5"/></linearGradient>
+    <filter id="s" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="7" stdDeviation="9" flood-color="#0f172a" flood-opacity=".10"/></filter>
+    <marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#64748b"/></marker>
+    <style>.t{font:700 34px Arial,'Microsoft YaHei',sans-serif;fill:#0f172a}.st{font:400 16px Arial,'Microsoft YaHei',sans-serif;fill:#64748b}.h{font:700 18px Arial,'Microsoft YaHei',sans-serif;fill:#0f172a}.p{font:400 14px Arial,'Microsoft YaHei',sans-serif;fill:#475569}.lane{font:700 17px Arial,'Microsoft YaHei',sans-serif;fill:#334155}.e{stroke:#64748b;stroke-width:2;fill:none;marker-end:url(#ar)}</style>
+  </defs>
+  <rect width="1440" height="900" fill="url(#bg2)"/>
+  <text x="64" y="62" class="t">身份、权限与审计安全架构</text>
+  <text x="64" y="92" class="st">安全控制在服务端执行；前端仅负责展示可访问能力，不作为授权边界</text>
+
+  <rect x="60" y="132" width="1320" height="116" rx="22" fill="#fff" stroke="#cbd5e1" filter="url(#s)"/>
+  <text x="84" y="165" class="lane">请求入口</text>
+  <g transform="translate(110,184)"><rect width="245" height="44" rx="12" fill="#eff6ff" stroke="#60a5fa"/><text x="122" y="28" text-anchor="middle" class="h">Vue工作台</text></g>
+  <g transform="translate(430,184)"><rect width="245" height="44" rx="12" fill="#eff6ff" stroke="#60a5fa"/><text x="122" y="28" text-anchor="middle" class="h">Streamlit入口</text></g>
+  <g transform="translate(750,184)"><rect width="245" height="44" rx="12" fill="#f8fafc" stroke="#94a3b8"/><text x="122" y="28" text-anchor="middle" class="h">脚本与受控连接器</text></g>
+  <g transform="translate(1070,184)"><rect width="245" height="44" rx="12" fill="#f8fafc" stroke="#94a3b8"/><text x="122" y="28" text-anchor="middle" class="h">运维与审计读取</text></g>
+
+  <rect x="60" y="286" width="1320" height="246" rx="22" fill="#fff" stroke="#cbd5e1" filter="url(#s)"/>
+  <text x="84" y="320" class="lane">服务端安全网关</text>
+  <g transform="translate(92,348)"><rect width="220" height="142" rx="16" fill="#ecfdf5" stroke="#34d399"/><text x="110" y="31" text-anchor="middle" class="h">身份认证</text><text x="110" y="58" text-anchor="middle" class="p">PBKDF2-SHA256</text><text x="110" y="80" text-anchor="middle" class="p">随机盐 / 210000次迭代</text><text x="110" y="102" text-anchor="middle" class="p">失败锁定 / 登录限流</text><text x="110" y="124" text-anchor="middle" class="p">固定体验账号 / 哈希存储</text></g>
+  <g transform="translate(342,348)"><rect width="220" height="142" rx="16" fill="#ecfdf5" stroke="#34d399"/><text x="110" y="31" text-anchor="middle" class="h">会话与请求防护</text><text x="110" y="58" text-anchor="middle" class="p">服务端随机会话</text><text x="110" y="80" text-anchor="middle" class="p">HttpOnly / SameSite=Strict</text><text x="110" y="102" text-anchor="middle" class="p">CSRF双提交令牌</text><text x="110" y="124" text-anchor="middle" class="p">CORS白名单 / 安全响应头</text></g>
+  <g transform="translate(592,348)"><rect width="220" height="142" rx="16" fill="#eef2ff" stroke="#818cf8"/><text x="110" y="31" text-anchor="middle" class="h">授权决策</text><text x="110" y="58" text-anchor="middle" class="p">角色权限矩阵</text><text x="110" y="80" text-anchor="middle" class="p">页面 / 动作 / 对象范围</text><text x="110" y="102" text-anchor="middle" class="p">高风险职责分离</text><text x="110" y="124" text-anchor="middle" class="p">服务端逐请求校验</text></g>
+  <g transform="translate(842,348)"><rect width="220" height="142" rx="16" fill="#fff7ed" stroke="#fb923c"/><text x="110" y="31" text-anchor="middle" class="h">输入与文件安全</text><text x="110" y="58" text-anchor="middle" class="p">JSON与请求体上限</text><text x="110" y="80" text-anchor="middle" class="p">路径白名单与文件名净化</text><text x="110" y="102" text-anchor="middle" class="p">图像魔数 / MIME / 大小校验</text><text x="110" y="124" text-anchor="middle" class="p">敏感配置不入库</text></g>
+  <g transform="translate(1092,348)"><rect width="220" height="142" rx="16" fill="#fef2f2" stroke="#f87171"/><text x="110" y="31" text-anchor="middle" class="h">审计与追责</text><text x="110" y="58" text-anchor="middle" class="p">身份 / 角色 / 对象 / 原因</text><text x="110" y="80" text-anchor="middle" class="p">前后状态 / 时间 / 结果</text><text x="110" y="102" text-anchor="middle" class="p">HMAC链式完整性</text><text x="110" y="124" text-anchor="middle" class="p">按角色脱敏与只读审计</text></g>
+
+  <rect x="60" y="570" width="1320" height="256" rx="22" fill="#fff" stroke="#cbd5e1" filter="url(#s)"/>
+  <text x="84" y="604" class="lane">受保护业务资源</text>
+  <g transform="translate(92,634)"><rect width="230" height="150" rx="16" fill="#f8fafc" stroke="#94a3b8"/><text x="115" y="31" text-anchor="middle" class="h">作业与素材</text><text x="115" y="58" text-anchor="middle" class="p">任务 / 航线 / 上传</text><text x="115" y="82" text-anchor="middle" class="p">班组与区域数据范围</text><text x="115" y="106" text-anchor="middle" class="p">文件Hash与来源追溯</text><text x="115" y="130" text-anchor="middle" class="p">受控静态资源访问</text></g>
+  <g transform="translate(352,634)"><rect width="230" height="150" rx="16" fill="#f8fafc" stroke="#94a3b8"/><text x="115" y="31" text-anchor="middle" class="h">AI与模型</text><text x="115" y="58" text-anchor="middle" class="p">推理 / 数据集 / 标注</text><text x="115" y="82" text-anchor="middle" class="p">模型验收与晋级</text><text x="115" y="106" text-anchor="middle" class="p">模型版本和制品Hash</text><text x="115" y="130" text-anchor="middle" class="p">AI管理员专属写权限</text></g>
+  <g transform="translate(612,634)"><rect width="230" height="150" rx="16" fill="#f8fafc" stroke="#94a3b8"/><text x="115" y="31" text-anchor="middle" class="h">复核与结论</text><text x="115" y="58" text-anchor="middle" class="p">普通问题：班组长</text><text x="115" y="82" text-anchor="middle" class="p">高风险：运维主管</text><text x="115" y="106" text-anchor="middle" class="p">AI原始输出不可覆盖</text><text x="115" y="130" text-anchor="middle" class="p">人工结论独立留存</text></g>
+  <g transform="translate(872,634)"><rect width="230" height="150" rx="16" fill="#f8fafc" stroke="#94a3b8"/><text x="115" y="31" text-anchor="middle" class="h">报告与工单</text><text x="115" y="58" text-anchor="middle" class="p">报告准备 / 发布门禁</text><text x="115" y="82" text-anchor="middle" class="p">高风险派发与关闭</text><text x="115" y="106" text-anchor="middle" class="p">整改证据与复验</text><text x="115" y="130" text-anchor="middle" class="p">状态机控制</text></g>
+  <g transform="translate(1132,634)"><rect width="190" height="150" rx="16" fill="#f8fafc" stroke="#94a3b8"/><text x="95" y="31" text-anchor="middle" class="h">审计资源</text><text x="95" y="58" text-anchor="middle" class="p">安全审计员只读</text><text x="95" y="82" text-anchor="middle" class="p">业务主管全域审计</text><text x="95" y="106" text-anchor="middle" class="p">普通角色仅见本人</text><text x="95" y="130" text-anchor="middle" class="p">AI管理员仅见AI域</text></g>
+
+  <path class="e" d="M230 228 L230 336"/><path class="e" d="M550 228 L452 336"/><path class="e" d="M870 228 L702 336"/><path class="e" d="M1190 228 L1202 336"/>
+  <path class="e" d="M702 490 L702 620"/><path class="e" d="M1202 490 L1202 620"/>
+  <text x="733" y="555" class="p">认证 → 授权 → 校验 → 业务状态变更 → 审计</text>
+</svg>
