@@ -1,8 +1,22 @@
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://gridvision-transmission-inspection.streamlit.app)
 # 输电巡检智能运营平台
 
 > 面向输电线路无人机巡检作业的 AI 运营与交付平台，统一承载任务规划、素材治理、视觉推理、人工复核、模型验收、报告发布、整改工单和 Bad Case 回流。
 
 平台以服务端业务状态机作为可信控制面，将 **模型原始输出、规则与资产风险、人工最终结论** 分层保存。所有关键动作均经过身份认证、角色授权、对象范围校验、状态门禁和审计记录。
+## 在线体验
+
+[进入 GridVision 输电巡检智能运营平台](https://gridvision-transmission-inspection.streamlit.app)
+
+| 角色 | 用户名 | 密码 |
+|---|---|---|
+| 一线巡检员 | `inspector` | `123456` |
+| 班组长 | `teamlead` | `123456` |
+| 运维主管 | `manager` | `123456` |
+| AI 管理员 | `aiadmin` | `123456` |
+| 安全审计员 | `auditor` | `123456` |
+
+在线环境使用公开示例数据，不包含真实业务信息。
 
 ## 目录
 
